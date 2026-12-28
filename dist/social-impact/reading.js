@@ -8,13 +8,24 @@ export function excerpt(row){
   return hasText(row.translation,lang)?row.translation:t('Story awaiting translation','故事待翻译');
 }
 
+function sourceLine(row){
+  const p=row.photo_info;
+  if(row.edition!=='atlas-original'||!p||
+     !p.source?.startsWith('https://commons.wikimedia.org/wiki/File:')||
+     !p.license_url?.startsWith('https://creativecommons.org/licenses/by-sa/'))return '';
+  const link=(href,text)=>`<a href="${esc(href)}" rel="noopener noreferrer" target="_blank" style="color:inherit;text-decoration:underline">${esc(text)}</a>`;
+  return `<p class="reference-credit" style="font-size:0.9rem;line-height:1.6;color:#40637e;margin:12px 0 22px">
+    ${t('Reference photo','参考照片')} · ${link(p.source,p.author)} · ${link(p.license_url,p.license)} · ${t('Resized WebP','缩放并转为 WebP')}
+    <br>${esc(t(p.description_en,p.description))}</p>`;
+}
+
 // The same original/translation controls are used on the map and in the gallery.
 export function storyBlock(row){
   const other=row.language!==lang||editedEnglish(row);
   return `<div class="story-head"><span class="index" id="story-label"></span>
     ${other?`<button type="button" class="link" id="original">${t('Show Original','查看原文')}</button>
     ${row.can_translate||editedEnglish(row)?'<button type="button" class="link" id="translate"></button>':''}`:''}</div>
-    <p class="prose story-text" aria-live="polite">${esc(excerpt(row))}</p>`;
+    <p class="prose story-text" aria-live="polite">${esc(excerpt(row))}</p>${sourceLine(row)}`;
 }
 export function bindStory(root,row,base){
   const original=root.querySelector('#original'),translate=root.querySelector('#translate');

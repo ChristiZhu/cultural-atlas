@@ -26,8 +26,12 @@ export const connectionFor=row=>localized(row.relationship,row.relationship_tran
 export const proposalKey=value=>value.normalize('NFKC').toLowerCase().replace(/[\s\p{Pd}]+/gu,'');
 export const categories=()=>({food:t('Food','美食'),everyday:t('Everyday Life','日常生活'),architecture:t('Architecture','建筑'),craft:t('Craft','工艺'),other:t('Other','其他')});
 export const credits=()=>({anonymous:t('Anonymous','匿名'),nickname:t('Nickname','昵称'),real:t('Real name','真实姓名')});
-export const credit=row=>row.attribution==='anonymous'?credits().anonymous:localized(row.credit,row.credit_translation)||
+const signature=row=>row.attribution==='anonymous'?credits().anonymous:localized(row.credit,row.credit_translation)||
   t('Original credit','原署名')+' · '+row.credit;
+// Editorial stories use the same reader and controls as contributed stories.
+export const credit=row=>row.edition==='atlas-original'
+  ?t('A Cultural Atlas original','Cultural Atlas 创作')+' · '+signature(row)
+  :signature(row);
 export const language=code=>code==='zh'?t('Chinese','中文'):t('English','英文');
 export const statuses=()=>({pending:t('Pending','待审核'),published:t('Published','已发布'),rejected:t('Rejected','已拒绝'),revision:t('Revision requested','已要求修改')});
 const assets=new URL('../assets/',import.meta.url);
