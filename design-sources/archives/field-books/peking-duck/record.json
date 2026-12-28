@@ -1,0 +1,135 @@
+{
+  "id": "peking-duck",
+  "city": "beijing",
+  "item": "Peking Duck",
+  "category": "food",
+  "element": "BJ-F-004",
+  "row": 11,
+  "name": [
+    "Beijing Roast Duck",
+    "北京烤鸭"
+  ],
+  "palette": [
+    "#973D25",
+    "#C57839",
+    "#53362E"
+  ],
+  "mode": [
+    "horizontal",
+    "asymmetric",
+    "weak"
+  ],
+  "patterns": [
+    "diagonal",
+    "half-drop",
+    "grid"
+  ],
+  "layout": 1,
+  "crop": [
+    0.5,
+    0.49,
+    0.46
+  ],
+  "short": [
+    "Beijing Roast Duck",
+    "北京烤鸭"
+  ],
+  "place": [
+    "Beijing · The carving table",
+    "北京 · 片鸭上桌"
+  ],
+  "hook": [
+    "The skin on every slice",
+    "一片鸭，两种质地"
+  ],
+  "caption": [
+    "Carved duck with its lacquered skin facing up",
+    "片好的烤鸭，皮面朝上"
+  ],
+  "caption2": [
+    "A cook works at the carving station.",
+    "厨师在工作台前片鸭。"
+  ],
+  "story": [
+    "A Qing account of the imperial kitchen mentions roast duck among the dishes for Mid-Autumn. In Beijing today, part of the pleasure comes before the first bite, as a whole duck turns into a platter of slices.",
+    "清代文献记述中秋御膳时曾提到炉鸭。在今天的北京，整鸭在食客眼前变成一盘薄片，品尝之前已多了一重期待。"
+  ],
+  "context": [
+    "Two established ovens give the cook different ways to manage heat. Bianyifang closes the oven. Quanjude suspends ducks near a fire and turns them as the surfaces colour.",
+    "两种炉法有不同的控火办法。便宜坊用焖炉，封闭炉门蓄热。全聚德用挂炉，把鸭坯吊在火旁，随上色程度转动。"
+  ],
+  "status": [
+    "The national heritage register records the Bianyifang closed-oven and Quanjude hanging-oven skills separately under roast duck techniques.",
+    "国家级非遗“烤鸭技艺”分别收录便宜坊焖炉烤鸭技艺和全聚德挂炉烤鸭技艺。"
+  ],
+  "study": [
+    "The edge of a slice",
+    "片鸭的边缘"
+  ],
+  "material": [
+    "Hot skin fractures where tender meat bends. The carver follows the curve of the breast so that successive slices can share the same sweep when laid on the plate.",
+    "热鸭皮一折即脆，皮下的肉却柔软。片鸭时顺着鸭脯的弧度下刀，连续切出的肉片在盘中便有相近的走向。"
+  ],
+  "observation": [
+    "Watch the hand at the board, then return to the plate. A thin strip of brown skin caps each pale cut. The changing angle of those strips tells you how the duck was portioned.",
+    "先看片鸭师傅的手，再回到餐盘。浅色肉片上沿留着一层薄薄的褐色鸭皮。这些窄边倾斜角度的变化，透露了分片的方向。"
+  ],
+  "extraction": [
+    "Isolate three overlapping breast slices. The dark convex side and the pale seam below it are more distinctive together than the oval outline of the plate.",
+    "从盘中截取三片交叠的鸭脯。外凸的深色皮面与下方浅色切缝组合起来，比盘子的椭圆轮廓更有辨识度。"
+  ],
+  "modules": [
+    "Crisp edge / Cut face / Overlap",
+    "脆皮 / 切面 / 交叠"
+  ],
+  "colourNames": [
+    "Glaze / Roast / Shadow",
+    "酱色 / 烤色 / 暗部"
+  ],
+  "construction": [
+    "Bow a narrow strip over a tapered cut. Fan two copies away from the first. White slits carry the light edge of the meat through the darker skin.",
+    "把窄弧压在收尖的切面上，再把两片副本依次扇形展开。白色细缝让浅色肉边穿过深色皮面。"
+  ],
+  "level": [
+    "High abstraction. Three cuts and three bright seams carry the image. The platter and garnishes drop away.",
+    "高度抽象。三片肉和三道亮缝已能说明关系，省略餐盘与配菜。"
+  ],
+  "rhythm": [
+    "Move each row to the right by a third of a unit. The outer curve of one fan picks up the next slice across the gap.",
+    "每向下一行就右移约三分之一格。扇形外弧隔着空白，接续下一片的方向。"
+  ],
+  "sources": [
+    [
+      "China ICH · Bianyifang",
+      "中国非遗网 · 便宜坊焖炉技艺",
+      "https://www.ihchina.cn/project_details/14656"
+    ],
+    [
+      "China ICH · Quanjude",
+      "中国非遗网 · 全聚德挂炉技艺",
+      "https://www.ihchina.cn/project_details/14657"
+    ]
+  ],
+  "photos": [
+    [
+      "Peachyeung316",
+      "Peachyeung316",
+      "A Half of Peking Roasted Duck from China House Tai Po.jpg",
+      "https://commons.wikimedia.org/wiki/File:A_Half_of_Peking_Roasted_Duck_from_China_House_Tai_Po.jpg",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "Peachyeung316",
+      "Peachyeung316",
+      "A waiter is cutting to Peking roasted duck.jpg",
+      "https://commons.wikimedia.org/wiki/File:A_waiter_is_cutting_to_Peking_roasted_duck.jpg",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "inset": [
+    "Skin above meat",
+    "皮在外，肉在内"
+  ]
+}

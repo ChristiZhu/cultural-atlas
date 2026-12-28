@@ -1,0 +1,135 @@
+{
+  "id": "yongzuo",
+  "city": "taiyuan",
+  "item": "Yongzuo Temple",
+  "category": "architecture",
+  "element": "TY-A-003",
+  "row": 4,
+  "name": [
+    "Yongzuo Temple (Twin Pagoda Temple)",
+    "永祚寺（双塔寺）"
+  ],
+  "palette": [
+    "#5F5147",
+    "#C8A478",
+    "#426E69"
+  ],
+  "mode": [
+    "vertical",
+    "asymmetric",
+    "strong"
+  ],
+  "patterns": [
+    "half-drop",
+    "grid",
+    "diamond"
+  ],
+  "layout": 3,
+  "crop": [
+    0.62,
+    0.42,
+    0.64
+  ],
+  "short": [
+    "Yongzuo Temple",
+    "永祚寺"
+  ],
+  "place": [
+    "Twin Pagodas · Haozhuang, Taiyuan",
+    "太原郝庄 · 双塔寺"
+  ],
+  "hook": [
+    "The gap between two towers",
+    "双塔之间的天空"
+  ],
+  "caption": [
+    "The nearer tower takes up more of the sky.",
+    "近处的塔占据了更多天空。"
+  ],
+  "caption2": [
+    "Wenfeng Pagoda, seen one course at a time.",
+    "逐层仰望文峰塔的砖檐。"
+  ],
+  "story": [
+    "Yongzuo began in the late Ming with a single tower. Wenfeng went up first. The addition of Xuanwen during an expansion gave the temple its familiar name, Shuangta Si, the Twin Pagoda Temple.",
+    "永祚寺初建于明代晚期，最初只有文峰塔。后来扩建，添了宣文佛塔。两塔并立，才有了人们熟悉的“双塔寺”之名。"
+  ],
+  "context": [
+    "The two towers stand more than forty metres apart. Walk a little way along the wall. One tower slides behind the other, and a pair that looked almost equal becomes a study in distance.",
+    "双塔相距四十多米。沿院墙走一小段，一座塔就会滑到另一座身后。看似相近的两个形体，因为距离显出大小的变化。"
+  ],
+  "status": [
+    "Yongzuo is a nationally protected historic site in Yingze district. The unequal heights in the drawing describe a viewpoint.",
+    "永祚寺位于迎泽区，是全国重点文物保护单位。图中的高低差表现观看角度。"
+  ],
+  "study": [
+    "Measuring height in brick",
+    "数着砖檐看高度"
+  ],
+  "material": [
+    "Each octagonal brick shaft rises through thirteen storeys. Projecting courses form eaves. As the faces narrow towards the top, the repeated shadows become the easiest way to count the levels.",
+    "两座八角砖塔各有十三层。砖层挑出形成檐口。塔面向上收窄，檐底重复的阴影反倒成了最容易数清的层次。"
+  ],
+  "observation": [
+    "On a single tower, follow the corner nearest you. It divides a light face from a darker one. At each ledge that vertical division bends briefly into a chevron.",
+    "看一座塔离自己最近的转角。它把亮面与暗面分开。到了每一层檐口，这条竖向分界都会短暂地转成折角。"
+  ],
+  "extraction": [
+    "Frame both spires above the wall. Let the nearer shaft occupy more of the frame and keep the wedge of daylight between the silhouettes.",
+    "截取院墙以上的两个塔尖。放大近塔，留下两道剪影之间逐渐张开的楔形天光。"
+  ],
+  "modules": [
+    "Near tower / Far tower / Eaves",
+    "近塔 / 远塔 / 砖檐"
+  ],
+  "colourNames": [
+    "Brick / Clay / Glaze",
+    "砖灰 / 陶土 / 琉璃"
+  ],
+  "construction": [
+    "Step the two outlines outwards as they descend. Give each its own axis. Reduce thirteen layers to a handful of chevrons at the same relative heights.",
+    "塔身向下逐级放宽，各自保留中轴。十三层压缩成几道折线，在两塔相应高度呼应。"
+  ],
+  "level": [
+    "Medium abstraction. Keep the changing widths and two distinct tips. The open interval is as important as the brickwork.",
+    "中度抽象。保留渐变的塔身宽度和两个塔尖。塔间空隙和砖塔本身同样重要。"
+  ],
+  "rhythm": [
+    "Set the smaller tower beside the taller one and stagger the pairs. The open gap lets a second skyline appear behind the first.",
+    "每组让小塔靠在大塔一侧，再隔行错开。第二排的轮廓从前排空隙中升起。"
+  ],
+  "sources": [
+    [
+      "Shanxi Evening News · Yongzuo",
+      "山西晚报 · 永祚寺",
+      "https://app-new.sxwbs.com/pages/2025/12/16/8bf3faedee7243bd8d68cdd0f4e65b70.html"
+    ],
+    [
+      "The Paper · Twin Pagoda Temple",
+      "澎湃号 · 走进永祚寺",
+      "https://m.thepaper.cn/newsDetail_forward_11416105"
+    ]
+  ],
+  "photos": [
+    [
+      "Julien Lozelli",
+      "Julien Lozelli",
+      "Pagodas of Taiyuan.jpg",
+      "https://commons.wikimedia.org/wiki/File:Pagodas_of_Taiyuan.jpg",
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ],
+    [
+      "Gary Todd",
+      "Gary Todd",
+      "Wenfeng Pagoda, Shuang Ta Si Temple (10111223674).jpg",
+      "https://commons.wikimedia.org/wiki/File:Wenfeng_Pagoda%2C_Shuang_Ta_Si_Temple_%2810111223674%29.jpg",
+      "CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "inset": [
+    "Thirteen ledges",
+    "十三层出檐"
+  ]
+}

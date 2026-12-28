@@ -4,20 +4,23 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  const browser=await chromium.launch({channel:'chrome',headless:true});
  const page=await browser.newPage({viewport:{width:1512,height:982},reducedMotion:'reduce'});
  await page.goto(process.env.ATLAS_PREVIEW_URL||'http://127.0.0.1:4173/cultural-atlas/');
- await page.locator('#home [data-language=zh]').click();await page.waitForFunction(()=>document.documentElement.lang==='zh-CN');
+ assert.deepEqual(await page.locator('#home [data-language]').allTextContents(),['EN','中文']);
  for(const [width,height] of [[1280,720],[1512,982],[1920,1080],[2560,1440]]){
   await page.setViewportSize({width,height});
   const geometry=await page.evaluate(()=>{const h=document.querySelector('.entrance-instruction').getBoundingClientRect(),w=document.querySelector('#enter-window').getBoundingClientRect();return {hintTop:h.top,hintBottom:h.bottom,windowBottom:w.bottom};});
   assert(geometry.hintTop>geometry.windowBottom+15);assert(geometry.hintBottom<height);
  }
- await page.setViewportSize({width:1512,height:982});await page.locator('#enter-window').click();await page.waitForSelector('#corkboard.scene--active');
+ await page.setViewportSize({width:1512,height:982});await page.locator('#enter-window').click();
+ await page.waitForSelector('#world.scene--active');
+ await page.selectOption('#world-country','CHN');await page.locator('.world-explore').click();await page.waitForSelector('#corkboard.scene--active');
+ await page.locator('#corkboard [data-language=zh]').click();await page.waitForFunction(()=>document.documentElement.lang==='zh-CN');
  const switcher=await page.locator('#corkboard .language-switcher').boundingBox();assert(switcher.width<115&&switcher.height<40);
  for(const city of ['guangzhou','beijing','shanghai','dehong','taiyuan']){
   await page.locator(`#corkboard [data-card=${city==='taiyuan'?'shanxi':city}]`).click();await page.waitForFunction(city=>document.querySelector('#guangzhou').dataset.city===city,city);
   await page.waitForSelector('#guangzhou.scene--active');
   const labels=page.locator('.panel-art [data-filter-art] [data-locale-chinese]');
   for(const item of await labels.all()){assert.equal(await item.evaluate(n=>getComputedStyle(n).stroke),'none');assert.equal(await item.evaluate(n=>getComputedStyle(n).fill),'rgb(248, 210, 77)');}
-  await page.screenshot({path:`work/localization/map-${city}-refined.png`});
+  await page.screenshot({path:(process.env.ATLAS_SHOTS||'work/localization')+`/map-${city}-refined.png`});
   await page.locator('#guangzhou [data-nav=corkboard]').click();await page.waitForSelector('#corkboard.scene--active');
  }
  await page.locator('.board-tab--create').click();await page.waitForSelector('#icon-library.scene--active');

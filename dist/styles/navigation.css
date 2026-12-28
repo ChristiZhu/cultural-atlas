@@ -65,7 +65,7 @@ html:lang(zh) .nav-label-zh {display:block;font:inherit;color:inherit;white-spac
 }
 .board-navigation__links {display:flex;align-items:center;gap:clamp(12px, calc(20 * var(--unit)), 24px);flex:none}
 .board-navigation .board-tab {position:relative;inset:auto;flex:none;margin:0}
-.board-tab--about,.board-tab--community {--direction:1;--tilt:-1deg;transform:rotate(-1deg);color:#206eb8}
+.board-tab--about,.board-tab--community,.board-tab--voices {--direction:1;--tilt:-1deg;transform:rotate(-1deg);color:#206eb8}
 
 /* Small screens retain one readable row, with native horizontal scrolling if needed. */
 @media(max-width:700px) {
@@ -85,4 +85,10 @@ html:lang(zh) .nav-label-zh {display:block;font:inherit;color:inherit;white-spac
   .shared-navigation .nav-button::after {bottom:6px}
   .scene nav.board-navigation {justify-content:flex-start;overflow-x:auto;overflow-y:hidden;padding:6px 3px;scrollbar-width:thin;scrollbar-color:#3d291a66 transparent}
   .board-navigation .board-tab {font-size:14px;height:36px;padding:0 12px}
+}
+
+/* Allow the existing links to wrap without cutting off the last route. */
+@media(max-width:700px){
+ .scene:not(#about):not(#community):not(#guangzhou) nav.shared-navigation{flex-wrap:wrap;justify-content:flex-start;max-width:calc(100% - 32px);width:calc(100% - 32px);right:16px;gap:0 16px;overflow:visible}
+ .scene:not(#about):not(#community) nav.shared-navigation .nav-button{height:36px}
 }

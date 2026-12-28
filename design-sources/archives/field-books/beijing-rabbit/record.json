@@ -1,0 +1,135 @@
+{
+  "id": "beijing-rabbit",
+  "city": "beijing",
+  "item": "Lord Rabbit",
+  "category": "craft",
+  "element": "BJ-C-002",
+  "row": 15,
+  "name": [
+    "Beijing Rabbit God",
+    "北京兔儿爷"
+  ],
+  "palette": [
+    "#9F302F",
+    "#E8C453",
+    "#274976"
+  ],
+  "mode": [
+    "vertical",
+    "vertical",
+    "strong"
+  ],
+  "patterns": [
+    "grid",
+    "half-drop",
+    "diamond"
+  ],
+  "layout": 0,
+  "crop": [
+    0.48,
+    0.26,
+    0.53
+  ],
+  "short": [
+    "Beijing Rabbit God",
+    "北京兔儿爷"
+  ],
+  "place": [
+    "Mid-Autumn · Painted clay",
+    "中秋节俗 · 泥彩塑"
+  ],
+  "hook": [
+    "A visitor from the moon",
+    "月宫来的客人"
+  ],
+  "caption": [
+    "A painted Tu’er Ye with a tiger mount",
+    "骑虎的彩塑兔儿爷"
+  ],
+  "caption2": [
+    "Rabbit figures on display in Liulichang, Beijing.",
+    "北京琉璃厂街头陈列的兔儿爷。"
+  ],
+  "story": [
+    "In a Beijing story, the moon rabbit came down to help the sick. Each Mid-Autumn, makers gave the visitor a place in the city. Sellers once piled the figures so high that the stalls were known as rabbit hills.",
+    "北京民间故事里，玉兔下凡为人治病。每逢中秋，手艺人又把这位访客带回城中。过去摊贩将泥塑一层层码高，人称“兔儿爷山”。"
+  ],
+  "context": [
+    "A rabbit’s ears rise over a warrior’s helmet. The rider might sit on a tiger, a lion or a mountain. Change the mount and the outline below the waist changes completely.",
+    "兔耳从武将的头盔上方探出。兔儿爷可以骑虎、骑狮，也可以坐在山上。换一个坐骑，腰以下的形状就全变了。"
+  ],
+  "status": [
+    "The national list records Beijing Tu’er Ye as clay sculpture. The seasonal figure has a life both as a festival offering and as a toy.",
+    "北京兔儿爷以泥塑项目列入国家级非遗名录。这件中秋节物既曾是供奉的形象，也是孩子的玩具。"
+  ],
+  "study": [
+    "Painting the armour",
+    "用彩笔披甲"
+  ],
+  "material": [
+    "Clay supplies the rounded face and the mass of the shoulders. The brush supplies the rest. A helmet rim, tiny eyes and the panels of a breastplate can all sit on the same smooth surface.",
+    "泥胎塑出圆脸与两肩的体量，余下的细节交给画笔。盔沿、小眼睛和胸甲的分区，都可以落在同一片平滑的泥面上。"
+  ],
+  "observation": [
+    "Even on a crowded shelf, two pale ears stand clear of the flags. The descending point of the helmet answers the rising point of the chest ornament.",
+    "即使货架拥挤，一对浅色长耳也能越过靠旗。额前下垂的盔尖与胸口向上的饰片彼此呼应。"
+  ],
+  "extraction": [
+    "Frame the figure from the ear tips to the breastplate. The upper half identifies the rider wherever the maker chooses to seat it.",
+    "从耳尖截到胸甲。无论匠人把兔儿爷安放在何种坐骑上，上半身都保留身份特征。"
+  ],
+  "modules": [
+    "Ears / Helmet / Armour",
+    "双耳 / 头盔 / 胸甲"
+  ],
+  "colourNames": [
+    "Robe / Gilt / Enamel blue",
+    "红袍 / 盔金 / 蓝彩"
+  ],
+  "construction": [
+    "Reflect a tapered ear across the face. Bend the helmet band into a central point. Set the round badge between the sloping sides of the breastplate.",
+    "将一只收尖的耳朵沿脸部中轴镜映。盔沿向中央折出尖角，胸甲的斜边之间留一枚圆章。"
+  ],
+  "level": [
+    "The existing Atlas symbol keeps the narrow eyes and round badge. The drawing isolates the shapes already present in that vector.",
+    "沿用图谱已有的窄眼与圆章符号。此处把原矢量图中的形状分开观察。"
+  ],
+  "rhythm": [
+    "Align the badges in rows. A steady line of shoulders makes the long ears above them appear even taller.",
+    "让圆章排成横列。肩线稳定地连成一排，更显得上方双耳修长。"
+  ],
+  "sources": [
+    [
+      "China ICH · Beijing Tu’er Ye",
+      "中国非遗网 · 北京兔儿爷",
+      "https://www.ihchina.cn/project_details/14052.html"
+    ],
+    [
+      "Chaoyang Culture Bureau · Clay",
+      "朝阳区文化和旅游局 · 泥塑",
+      "https://www.beijing.gov.cn/renwen/bjgk/cygk/cyfy/202307/t20230712_3161042.html"
+    ]
+  ],
+  "photos": [
+    [
+      "Yongxinge",
+      "Yongxinge",
+      "Tuerye - Beijing Rabbit God.jpg",
+      "https://commons.wikimedia.org/wiki/File:Tuerye_-_Beijing_Rabbit_God.jpg",
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "N509FZ",
+      "N509FZ",
+      "Tu'er Ye on display at Liulichang East St (20240210145554).jpg",
+      "https://commons.wikimedia.org/wiki/File:Tu%27er_Ye_on_display_at_Liulichang_East_St_%2820240210145554%29.jpg",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "inset": [
+    "One ear, reflected",
+    "沿中线镜映长耳"
+  ]
+}

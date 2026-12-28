@@ -1,0 +1,12 @@
+{
+  "name": "cultural-atlas-perspectives",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.14" },
+  "scripts": {
+    "configure": "node configure.mjs",
+    "start": "node index.mjs",
+    "test": "node --test ../../tests/perspectives.mjs"
+  },
+  "dependencies": { "sharp": "0.35.6" }
+}

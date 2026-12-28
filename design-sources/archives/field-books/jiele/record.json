@@ -1,0 +1,140 @@
+{
+  "id": "jiele",
+  "city": "dehong",
+  "item": "Jiele Golden Pagoda",
+  "category": "architecture",
+  "element": "DH-A-004",
+  "row": 5,
+  "name": [
+    "Jiele Golden Pagoda",
+    "姐勒金塔"
+  ],
+  "palette": [
+    "#75511B",
+    "#D8B85C",
+    "#505D78"
+  ],
+  "mode": [
+    "radial",
+    "radial",
+    "none"
+  ],
+  "patterns": [
+    "four-way",
+    "diamond",
+    "grid"
+  ],
+  "layout": 0,
+  "crop": [
+    0.48,
+    0.61,
+    0.6
+  ],
+  "short": [
+    "Jiele Golden Pagoda",
+    "姐勒金塔"
+  ],
+  "place": [
+    "Jiele village · Ruili, Dehong",
+    "德宏瑞丽 · 姐勒寨"
+  ],
+  "hook": [
+    "One centre, sixteen voices",
+    "一主十六从"
+  ],
+  "caption": [
+    "The main pagoda seen through the outer ring",
+    "从外围小塔间望向主塔"
+  ],
+  "caption2": [
+    "White bases separate the neighbouring gold spires.",
+    "白色塔基将相邻的金色塔尖分开。"
+  ],
+  "story": [
+    "The pagodas at Jiele have been rebuilt more than once. The present group took shape in the early 1980s. Smaller towers funded by the community gathered around a much larger central stupa.",
+    "姐勒金塔历经重修。今天的群塔在二十世纪八十年代初逐渐成形，民众集资兴建的小塔围绕着高大的主塔。"
+  ],
+  "context": [
+    "At the lighting festival, points of candlelight gather around the monument. In daylight a similar rhythm comes from the many smaller tips that appear and disappear as a visitor moves.",
+    "点灯节上，烛光在塔周汇聚。到了白天，绕塔行走时，一座座小塔尖相继显露又彼此遮掩，形成相似的节奏。"
+  ],
+  "status": [
+    "The Theravada Buddhist group stands near Ruili. Regional records list protection at Dehong prefectural level in 1989.",
+    "这组南传佛教佛塔位于瑞丽。地方文物资料记载，姐勒金塔于1989年列为德宏州级文物保护单位。"
+  ],
+  "study": [
+    "Walk the circumference",
+    "沿塔基绕行"
+  ],
+  "material": [
+    "A central spire rises above sixteen smaller brick stupas. They vary in size. From ground level, one tip can hide an entire tower behind it. A plan can show all seventeen at once.",
+    "主塔高出周围十六座大小不一的砖砌小塔。平视时，前方一座塔尖就可能挡住后面整座小塔。换成俯视示意图，十七座塔才会同时出现。"
+  ],
+  "observation": [
+    "White stepped bases set off the gold above. Horizontal ledges catch the light in fine bands, while at the top the spires draw together into points.",
+    "白色台阶状塔基衬起上部的金色塔身。水平凸缘把亮光分成细带，向上却一齐收成尖点。"
+  ],
+  "extraction": [
+    "Switch from a cluster seen in elevation to a count seen from above. The gaps allow the eye to move around the centre without losing its place.",
+    "从立面的群塔换到俯视的计数图。塔与塔之间留出间隙，视线就能围绕中心逐一辨认。"
+  ],
+  "modules": [
+    "Main stupa / Four axes / Twelve tips",
+    "主塔 / 四方塔 / 十二尖"
+  ],
+  "colourNames": [
+    "Deep gold / Gilt / Blue grey",
+    "深金 / 鎏金 / 蓝灰"
+  ],
+  "construction": [
+    "Place a hollow disc in the middle. Around it repeat four groups, each with a large diamond, a smaller diamond and two dots. The intervals are schematic.",
+    "中心放一只圆环，外围重复四组，每组有一大一小两枚菱形和两个圆点。间距采用示意比例。"
+  ],
+  "level": [
+    "High abstraction. One plus four plus twelve preserves the count. The concentric mark describes a group rather than a single tower.",
+    "高度抽象。用一加四加十二保留总数，同心的符号表现整组塔的关系。"
+  ],
+  "rhythm": [
+    "A quarter turn exchanges the four groups. The disc looks steady while the pale channels between the spires make a second pattern.",
+    "转过四分之一周，四组小塔交换位置。圆心保持稳定，尖端之间的留白织出第二层图案。"
+  ],
+  "sources": [
+    [
+      "People’s Daily · Ruili lights",
+      "人民网 · 瑞丽点灯节",
+      "https://pic.people.com.cn/n1/2017/0430/c1016-29245394.html"
+    ],
+    [
+      "Ruili · Visitor guide",
+      "澎湃政务 · 瑞丽行程",
+      "https://www.thepaper.cn/newsDetail_forward_2957837"
+    ],
+    [
+      "Jiele · Gazetteer references",
+      "姐勒金塔 · 地方志书目",
+      "https://zh.wikipedia.org/wiki/%E5%A7%90%E5%8B%92%E9%87%91%E5%A1%94"
+    ]
+  ],
+  "photos": [
+    [
+      "瑞丽江的河水",
+      "瑞丽江的河水",
+      "姐勒金塔 - 2025-11-03 06.jpg",
+      "https://commons.wikimedia.org/wiki/File:%E5%A7%90%E5%8B%92%E9%87%91%E5%A1%94_-_2025-11-03_06.jpg",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "Smartneddy",
+      "Smartneddy",
+      "Jiele Pagoda01.jpg",
+      "https://commons.wikimedia.org/wiki/File:Jiele_Pagoda01.jpg",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "inset": [
+    "Sixteen around one",
+    "一主塔，十六小塔"
+  ]
+}

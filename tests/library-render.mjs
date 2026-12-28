@@ -18,7 +18,7 @@ for scene in ['cities','choose-icons']:
 print(json.dumps(cells))
 `],{encoding:'utf8'}));
 const paths=svg=>[...svg.matchAll(/\bd="([^"]+)"/g)].map(m=>m[1]);
-for(const scene of ['cities','choose-icons'])assert.equal(cells.filter(c=>c.scene===scene).length,24);
+for(const scene of ['cities','choose-icons'])assert.equal(cells.filter(c=>c.scene===scene).length,41);
 for(const cell of cells){
  const source=sources.find(s=>s.scene===cell.scene&&s.id===cell.id)||sources.find(s=>s.scene==='new'&&s.id===cell.id);
  assert.deepEqual(paths(cell.art),paths(source.svg),`${cell.id}: original Figma paths must be preserved`);
@@ -31,4 +31,4 @@ for(const cell of cells){
  assert(Math.abs((top+bottom)/8-46)<.4,`${cell.id}/${cell.scene}: vertical ink alignment`);
  if(source.scene==='new')assert.deepEqual(paths(fs.readFileSync(`dist/assets/pattern-icons/${cell.id}.svg`,'utf8')),paths(source.svg),'Pattern generation reuses the same Figma paths');
 }
-console.log('PASS: 24 original vector glyphs in both views, centered on actual ink within 0.4px, unclipped and identical Figma paths in new pattern assets.');
+console.log('PASS: 41 vector glyphs in both views, centered on actual ink within 0.4px, unclipped and identical Figma paths in new pattern assets.');

@@ -10,8 +10,8 @@ The frontend uses this public API URL in `dist/index.html`; it contains no servi
 Run `node server/index.mjs` (Node.js 24+) and open
 http://127.0.0.1:4173/cultural-atlas/. Keep the server running while previewing.
 The release frontend points at the real hosted gallery, including in local previews: publishing
-there is a public write. For isolated development, temporarily set the `community-api` meta
-content to `./api/community/`. Local SQLite data is stored in ignored
+there is a public write. For isolated development run `ATLAS_LOCAL_COMMUNITY=1 node server/index.mjs`.
+The server then serves the same HTML with a local API URL. Local SQLite data is stored in ignored
 `work/community/community.sqlite`. Do not commit databases or backups.
 
 ## Hosted API deployment
@@ -115,19 +115,25 @@ python3 scripts/version-browser-modules.py YOUR_NEW_RELEASE_ID
 
 ## Reflection localization
 
-Detail requests accept `?lang=en` or `?lang=zh`; names and saved artwork do not change.
-Original reflections stay in `patterns.reflection`. Separate translations are cached in
-`translations`, keyed by publication and language, and are deleted during moderation.
-The original 18 project texts have reviewed Chinese translations in
-`project-translations.mjs`. Other public reflections use the MyMemory translation API
-(https://mymemory.translated.net/doc/spec.php). Only the public reflection is sent, not the
-creator name, image or account information. The service has a free quota and is not an
-unlimited translation SLA. Provider errors/quotas retain the original, display an honest
-unavailable message, and wait 30 minutes before trying again. Successful translations
-are cached; concurrent reads in one worker share the in-flight request. Segments respect
-the provider's 500-byte UTF-8 request cap, with a 12-second overall timeout.
+The gallery first loads the original public post. It requests `?lang=en` or `?lang=zh` only
+when the reflection contains text in the other language. The original remains in
+`patterns.reflection`. Successful translations go into the separate `translations`
+table by post and language. Simultaneous reads share a request. Only the original
+Atlas Studio collection uses the existing reviewed copy in `project-translations.mjs`.
 
-New translation providers can replace `machineTranslate` without changing saved works,
-frontend language state or database structure. Never display a quota error as a translation.
+Both the backend and the browser use `dist/scripts/community/translation.js` for
+[MyMemory](https://mymemory.translated.net/doc/spec.php). Only published text goes
+to the service. Mixed descriptions are split by script. Requests stay below 500 UTF-8
+bytes and each provider attempt has an 8.5 second deadline. If the host cannot translate,
+the browser can contact MyMemory directly without credentials. This exposes the reader's
+IP to that service. The tab reuses up to 100 successful results. If both attempts fail
+the reader sees the original. Failed responses are never saved. Earlier empty cache rows
+allow immediate retries. Moderation continues to remove cached translations.
 
-Run `node tests/community-translation.mjs` for cache, original preservation and failure tests.
+Build and release the hosted API with the new icon metadata and SVG before releasing
+the static site. This allows publication of Siu Mai patterns without a database migration.
+
+Run `node tests/community-translation.mjs` for service tests. With Chrome and Playwright,
+`node tests/siu-mai-browser.cjs` uses an isolated in-memory gallery and simulates an outage.
+Set `ATLAS_LIVE_TRANSLATION=1` to check real translations and late responses with a test
+reflection. Set `ATLAS_SHOTS` to a directory to save screenshots.

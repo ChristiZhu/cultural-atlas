@@ -1,0 +1,135 @@
+{
+  "id": "menghuan",
+  "city": "dehong",
+  "item": "Menghuan Golden Pagoda",
+  "category": "architecture",
+  "element": "DH-A-001",
+  "row": 2,
+  "name": [
+    "Menghuan Great Golden Pagoda",
+    "勐焕大金塔"
+  ],
+  "palette": [
+    "#7F5222",
+    "#E3B541",
+    "#365D51"
+  ],
+  "mode": [
+    "vertical",
+    "vertical",
+    "strong"
+  ],
+  "patterns": [
+    "grid",
+    "half-drop",
+    "diamond"
+  ],
+  "layout": 2,
+  "crop": [
+    0.53,
+    0.37,
+    0.56
+  ],
+  "short": [
+    "Menghuan Pagoda",
+    "勐焕大金塔"
+  ],
+  "place": [
+    "Great Golden Pagoda · Mangshi",
+    "德宏芒市 · 雷牙让山"
+  ],
+  "hook": [
+    "A bell above the city",
+    "城上金钟"
+  ],
+  "caption": [
+    "The upper tiers above the hall in Mangshi",
+    "芒市塔殿上方的层层金顶"
+  ],
+  "caption2": [
+    "A staircase climbs between two sculpted guardians.",
+    "两侧的守护造像引出上山的台阶。"
+  ],
+  "story": [
+    "Two older pagodas, one on the hill and one in town, were lost in the twentieth century. The rebuilding project brought their memories together on Leiyarang Hill above Mangshi.",
+    "山上的雷牙让山佛塔和城里的勐焕大金塔先后毁于二十世纪。重建时，人们将两塔的记忆合在了一处，选址在芒市上方的雷牙让山。"
+  ],
+  "context": [
+    "Seen from below, the gold outline marks the hill. Inside, four images on a central pier face the cardinal directions. The building offers a different orientation to someone standing in the hall.",
+    "从城里抬头看，金色轮廓标出山顶的位置。入殿后，中心方柱四面的佛像各朝一个方向。身处殿内，定位的方式也随之改变。"
+  ],
+  "status": [
+    "The present main structure was completed and consecrated in 2007. It is a contemporary place of Theravada Buddhist worship in a Dai cultural setting.",
+    "现有主体建筑于2007年落成开光，是傣族文化环境中的当代南传佛教礼佛场所。"
+  ],
+  "study": [
+    "From hall to summit",
+    "从殿堂到塔刹"
+  ],
+  "material": [
+    "The hall has a broad footprint. Above it a great bell form carries a succession of thirteen bowl shapes. Each smaller profile narrows the distance between the outer edge and the centre line.",
+    "塔殿基部开阔。上方的大钟形体承接十三个钵形层次。每往上一层，外轮廓都向中轴靠近一些。"
+  ],
+  "observation": [
+    "The staircase and the gold summit line up on approach. Closer to the building, smaller pointed roofs screen the lower wall. The curved shoulder above still reads clearly.",
+    "走上台阶，金顶恰落在前进的轴线上。靠近塔身时，小尖顶渐渐挡住下部墙面，上方圆弧形的肩部却仍然清晰。"
+  ],
+  "extraction": [
+    "Choose the point where the broad shoulder begins to contract. Use the pointed portals below as a countershape to the solid curve above.",
+    "从宽肩开始收束的部位截取轮廓。下方尖拱形门洞与上方饱满的实心弧面互为正负形。"
+  ],
+  "modules": [
+    "Bell / Bowls / Hall",
+    "钟身 / 钵层 / 塔殿"
+  ],
+  "colourNames": [
+    "Bronze / Gold / Shade",
+    "铜褐 / 金色 / 檐影"
+  ],
+  "construction": [
+    "Join two concave sides to a rounded bell. Stack successively shorter bars on the shoulder. Cut a pointed opening up into the middle of the base.",
+    "内凹的两侧过渡到浑圆钟身。在肩部叠放逐层缩短的横条，底部中央向上切出一道尖拱。"
+  ],
+  "level": [
+    "Medium abstraction. Four bars stand for the longer stack. The opening below balances the tall, solid finial.",
+    "中度抽象。以四道短横代表连续钵层，底部留空与高耸实心的塔刹相衡。"
+  ],
+  "rhythm": [
+    "Align the portals and keep every spire upright. Each row becomes a sequence of dark shoulders above pale doorways.",
+    "门洞对齐，塔尖一律朝上。每一行都在浅色门洞上方连起深色弧肩。"
+  ],
+  "sources": [
+    [
+      "China National Radio · Menghuan",
+      "央广网 · 勐焕大金塔",
+      "https://m.cnr.cn/news/20170120/t20170120_523511682.shtml"
+    ],
+    [
+      "Phoenix · 2007 ceremony",
+      "凤凰网 · 金塔加冕典礼",
+      "https://fo.ifeng.com/news/200705/0527_14_43633.shtml"
+    ]
+  ],
+  "photos": [
+    [
+      "瑞丽江的河水",
+      "瑞丽江的河水",
+      "勐焕大金塔01.jpg",
+      "https://commons.wikimedia.org/wiki/File:%E5%8B%90%E7%84%95%E5%A4%A7%E9%87%91%E5%A1%9401.jpg",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "瑞丽江的河水",
+      "瑞丽江的河水",
+      "勐焕大金塔 - 2023-07-31 02.jpg",
+      "https://commons.wikimedia.org/wiki/File:%E5%8B%90%E7%84%95%E5%A4%A7%E9%87%91%E5%A1%94_-_2023-07-31_02.jpg",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "inset": [
+    "Four directions",
+    "由中心面向四方"
+  ]
+}

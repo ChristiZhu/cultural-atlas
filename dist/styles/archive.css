@@ -19,3 +19,23 @@
 .archive-cursor[hidden] { display: none; }
 .archive[data-book-state='FRONT_COVER']:not([aria-busy]):has([data-page='cover']:hover:not(:disabled)) .archive-art { filter: drop-shadow(4px 6px 5px rgb(0 0 0 / .15)); }
 .atlas[data-archive-open='true'] .ocean-ripples { animation-play-state: paused; }
+.archive>.language-switcher{top:16px;left:21px;z-index:8;gap:12px;background:#faf6e9;color:#355f58;min-height:44px;padding:4px 11px;font:19px/1.25 'Patrick Hand','Atlas Hand SC',serif;cursor:auto}
+.archive>.language-switcher button{min-height:36px;min-width:34px}
+.archive[aria-busy]>.language-switcher{pointer-events:none}
+.archive [hidden]{display:none}
+@media(max-width:700px){
+ .archive>.language-switcher{top:8px;left:12px;font-size:17px}
+}
+/* One leaf per screen. The whole plate retains the book's 1512 × 982 ratio. */
+@media(max-width:700px) and (orientation:portrait){
+ .archive .archive-stage{
+  --leaf-width:min(100vw,calc(100dvh * 645 / 982));
+  width:calc(var(--leaf-width) * 1512 / 645);height:calc(var(--leaf-width) * 982 / 645)
+ }
+ .archive[data-book-state^='SPREAD'] .archive-stage{margin-left:calc(var(--leaf-width)*.5)}
+ .archive[data-book-state^='SPREAD'][data-leaf='right'] .archive-stage{margin-left:calc(var(--leaf-width)*-.5)}
+ .archive[data-book-state^='SPREAD'] .archive-hit{width:42.66%}
+ .archive[data-book-state^='SPREAD'][data-leaf='right'] .archive-hit{left:50%}
+ .archive-cursor{display:none}
+ .archive,.archive-hit,.archive-hit button{cursor:pointer}
+}

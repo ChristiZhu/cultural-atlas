@@ -1,7 +1,7 @@
 import http from 'node:http';
 import {resolve,dirname,sep,extname} from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {statSync,createReadStream} from 'node:fs';
+import {statSync,readFileSync,createReadStream} from 'node:fs';
 import {cities} from '../dist/scripts/library-state.js';
 import {openPatternStore,publicEntry} from './pattern-store.mjs';
 import {uuid,validateSubmission} from './pattern-schema.mjs';
@@ -24,6 +24,12 @@ export function createCommunityServer({database=process.env.COMMUNITY_DB||resolv
         if(!file.startsWith(root+sep))throw error(404,'Not found.');
         let stat;try{stat=statSync(file);}catch{throw error(404,'Not found.');}
         if(!stat.isFile())throw error(404,'Not found.');
+        // Opt in to the isolated SQLite gallery for end-to-end testing.
+        if(file===resolve(root,'index.html')&&process.env.ATLAS_LOCAL_COMMUNITY==='1'){
+          const html=readFileSync(file,'utf8').replace(/(<meta name="community-api" content=")[^"]+/, '$1./api/community/');
+          res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});
+          res.end(req.method==='HEAD'?undefined:html);return;
+        }
         const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.json':'application/json','.woff2':'font/woff2','.png':'image/png'};
         res.writeHead(200,{'Content-Type':mime[extname(file)]||'application/octet-stream','Content-Length':stat.size});
         if(req.method==='HEAD')res.end();else createReadStream(file).on('error',()=>res.destroy()).pipe(res);

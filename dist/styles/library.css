@@ -53,3 +53,6 @@
 .workflow-button:hover img, .workflow-button:focus-visible img { transform: translateY(-2px); filter: brightness(1.06); }
 .workflow-button:active img { transform: translateY(1px) scale(.985); }
 @media (prefers-reduced-motion: reduce) { .workflow-button img { transition: none; } .workflow-button:hover img, .workflow-button:active img { transform: none; } }
+.library-source {z-index:2;cursor:pointer}
+.library-source:hover,.library-source:focus-visible {outline:2px solid #206eb8;outline-offset:3px}
+.library-source[hidden]{display:none}

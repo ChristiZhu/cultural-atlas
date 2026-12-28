@@ -1,6 +1,6 @@
 /** Shared map-space camera. Translation, scale and hit targets use Figma units. */
-export function createMapCamera({ surface, svg, world, bounds, onChange, onSelect, onDismiss, getInset }) {
-  const state = { zoom: 1, x: 0, y: 0 };
+export function createMapCamera({ surface, svg, world, bounds, initial, onChange, onSelect, onDismiss, getInset }) {
+  const state = { zoom: 1, x: 0, y: 0, ...initial };
   const limits = { min: .65, max: 4 };
   let motion, gesture;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');

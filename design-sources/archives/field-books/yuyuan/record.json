@@ -1,0 +1,135 @@
+{
+  "id": "yuyuan",
+  "city": "shanghai",
+  "item": "Yuyuan Garden",
+  "category": "architecture",
+  "element": "SH-A-001",
+  "row": 2,
+  "name": [
+    "Yuyuan Garden",
+    "豫园"
+  ],
+  "palette": [
+    "#315C52",
+    "#92B9B5",
+    "#893930"
+  ],
+  "mode": [
+    "horizontal",
+    "asymmetric",
+    "weak"
+  ],
+  "patterns": [
+    "diagonal",
+    "grid",
+    "half-drop"
+  ],
+  "layout": 2,
+  "crop": [
+    0.51,
+    0.58,
+    0.7
+  ],
+  "short": [
+    "Yuyuan Garden",
+    "豫园"
+  ],
+  "place": [
+    "Huangpu · Jiuqu Bridge and Huxinting",
+    "黄浦 · 九曲桥与湖心亭"
+  ],
+  "hook": [
+    "A turn changes the view",
+    "转身，又见一景"
+  ],
+  "caption": [
+    "Jiuqu Bridge in the Yuyuan precinct",
+    "豫园片区的九曲桥"
+  ],
+  "caption2": [
+    "The teahouse rises directly above the water.",
+    "湖心亭茶楼从水面上升起。"
+  ],
+  "story": [
+    "Work on the garden began in 1559, during the Ming dynasty. Rock, water and architecture let a visitor discover the grounds in pieces. A short walk can have many horizons.",
+    "豫园始建于明嘉靖三十八年，即1559年。叠石、水面和建筑把景色分段展开。走很短的一段路，眼前的远近层次就变了几次。"
+  ],
+  "context": [
+    "In the busy precinct outside the historic garden, Jiuqu Bridge runs beside Huxinting. Every bend on the way to the teahouse rearranges the pond, the rails and the surrounding roofs.",
+    "在历史园林外热闹的豫园片区，九曲桥通往湖心亭。走向茶楼的每一次转弯，都会重新排列池水、栏杆与周围的屋顶。"
+  ],
+  "status": [
+    "Yu Garden is a nationally protected historic site. This study follows the approach across the nearby pond in the commercial precinct.",
+    "豫园是全国重点文物保护单位。本研究沿相邻商城水面上的步行路线展开。"
+  ],
+  "study": [
+    "Taking the long way",
+    "让路绕一点"
+  ],
+  "material": [
+    "A straight crossing would make the pavilion a fixed destination. Along the angled deck the building slips sideways and then comes back. Paired rails make each change in direction visible.",
+    "直桥会让亭子始终停在视线正前方。沿折线桥面走，亭子一会儿滑向侧面，一会儿又回到眼前。两道栏杆将方向的变化描了出来。"
+  ],
+  "observation": [
+    "Look through the railing. Uprights drop into reflections, while the walkway appears to fold back on itself. Above the pond the dark timber reads as a continuous stroke.",
+    "透过栏杆，竖杆与水中的倒影接续，桥面则像折回自身。深色木构在水面上连成一笔。"
+  ],
+  "extraction": [
+    "Change from a photograph to a walking diagram. Keep a strip of water between adjacent runs. Without that interval the path becomes a solid patch.",
+    "从照片转向步行示意图。相邻桥段要隔出一线水面，否则折线就挤成了色块。"
+  ],
+  "modules": [
+    "Route / Turn / Landing",
+    "行径 / 折点 / 停步处"
+  ],
+  "colourNames": [
+    "Timber / Water / Pillar",
+    "木构 / 池水 / 朱柱"
+  ],
+  "construction": [
+    "Join alternating long runs with short returns, then widen the route into a ribbon. Mark its two landings with open squares. The drawing follows the walk schematically.",
+    "长段与短折交替相连，把路线扩成带状。两处落脚平台用空心方形标出。图中取步行节奏，略去实测比例。"
+  ],
+  "level": [
+    "High abstraction. A chain of corners stands for movement. The plan is a memory of the route, with the buildings removed.",
+    "高度抽象。一连串转角记录脚步，略去建筑，以示意平面记住路线。"
+  ],
+  "rhythm": [
+    "Slide each strip a third of a span sideways. The elbow of one bridge points into the water left by the next.",
+    "每排横移约三分之一跨，让一座桥的转角指向下一座桥留下的水面。"
+  ],
+  "sources": [
+    [
+      "Shanghai · Yu Garden",
+      "上海市政府 · 豫园",
+      "https://www.shanghai.gov.cn/citywalk/20260625/3a8ac74e088f4d468d9c3434b0b43d94.html"
+    ],
+    [
+      "Shanghai · Huxinting Teahouse",
+      "上海市政府 · 湖心亭茶楼",
+      "https://www.shanghai.gov.cn/nw4411/20250711/e8555d79474e4a6382a47bc2ab4db284.html"
+    ]
+  ],
+  "photos": [
+    [
+      "Qa003qa003",
+      "Qa003qa003",
+      "Jiuqu bridge 20150607 141901.jpg",
+      "https://commons.wikimedia.org/wiki/File:Jiuqu_bridge_20150607_141901.jpg",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "shankar s.",
+      "shankar s.",
+      "Jiu Qu Quiao bridge and a tea house in a dream like setting (36045396730).jpg",
+      "https://commons.wikimedia.org/wiki/File:Jiu_Qu_Quiao_bridge_and_a_tea_house_in_a_dream_like_setting_%2836045396730%29.jpg",
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "inset": [
+    "The view swings left",
+    "转弯后视线左移"
+  ]
+}

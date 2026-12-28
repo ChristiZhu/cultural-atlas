@@ -1,0 +1,127 @@
+{
+  "id": "xuhang",
+  "city": "shanghai",
+  "item": "Xuhang Straw Weaving",
+  "category": "craft",
+  "element": "SH-C-003",
+  "row": 16,
+  "name": [
+    "Xuhang Straw Weaving",
+    "徐行草编"
+  ],
+  "palette": [
+    "#76502B",
+    "#EAC582",
+    "#994333"
+  ],
+  "mode": [
+    "radial",
+    "radial",
+    "none"
+  ],
+  "patterns": [
+    "four-way",
+    "diamond",
+    "grid"
+  ],
+  "layout": 2,
+  "crop": [
+    0.39,
+    0.5,
+    0.37
+  ],
+  "short": [
+    "Xuhang Weaving",
+    "徐行草编"
+  ],
+  "place": [
+    "Xuhang, Jiading · Yellow grass",
+    "嘉定徐行 · 黄草"
+  ],
+  "hook": [
+    "A thread changes places",
+    "经纬换位"
+  ],
+  "caption": [
+    "Yellow-grass bags in the project photo collection",
+    "项目图片资料中的黄草编包"
+  ],
+  "caption2": [
+    "Coloured bands interrupt the natural fibre.",
+    "染色条带穿插在原色草茎之间。"
+  ],
+  "story": [
+    "In Xuhang, in Shanghai’s Jiading district, people have long made daily objects from local yellow grass. A light stem becomes a carrying surface when neighbours press tightly against it.",
+    "上海嘉定徐行一带，居民历来用当地黄草编织日用品。轻薄的一根草茎，和相邻草茎紧密挨在一起，就成为可以承重的包面。"
+  ],
+  "context": [
+    "A bag must turn a corner without breaking its pattern. The maker keeps tension even as the work rises from the base. A coloured band lets the eye follow that adjustment all the way round.",
+    "编包要让纹样过了转角仍能接续。从底面转到侧壁，手上要始终控制松紧。沿着彩带看一圈，就能看清这种调整。"
+  ],
+  "status": [
+    "Xuhang grass weaving is a national intangible heritage project in the traditional arts category, registered in Jiading.",
+    "徐行草编为嘉定区申报的国家级非物质文化遗产代表性项目，类别为传统美术。"
+  ],
+  "study": [
+    "Over one, under one",
+    "一挑一压"
+  ],
+  "material": [
+    "Smooth, tough stalks are dried, sorted and worked by hand. In a plain crossing the next strand reverses the order. Friction keeps the surface together before a rim binds the loose ends.",
+    "光滑坚韧的草茎经晾晒、分拣，再用手编结。平纹交叉时，下一根就要颠倒挑压次序。相互挤压的草茎先成面，收口再将散头束住。"
+  ],
+  "observation": [
+    "On the bag, pale fibres catch light in short dashes. A dark strip appears to stop at a crossing and reappears just beyond it. The break is a clue to depth.",
+    "包面浅色草茎反射出细短的亮线。深色草带在交叉处突然中断，随即又在另一侧露出。断开之处，正是上下关系的线索。"
+  ],
+  "extraction": [
+    "Take the smallest patch where both strands change position. Isolate a crossing from the bag wall so the pattern survives without its handle.",
+    "从包壁上找两组草带都发生换位的最小片段。截去提手，单凭交叉也能辨认编结方式。"
+  ],
+  "modules": [
+    "Warp / Weft / Overpass",
+    "经条 / 纬条 / 浮段"
+  ],
+  "colourNames": [
+    "Dried stem / Straw / Dye",
+    "草褐 / 草黄 / 染红"
+  ],
+  "construction": [
+    "Cross three strips with three more. Break the lower strand at each meeting, reversing the order on the next row. Turn the square through 45 degrees.",
+    "三纵三横交叉，每次交会只截断下方的草带。下一行颠倒挑压次序，再把方格整体转过45度。"
+  ],
+  "level": [
+    "High abstraction. A light gap on each side of a top strand makes the alternating depth visible in a single ink.",
+    "高度抽象。浮起的草带两侧各留一道空白，让单色也能读出交替的层次。"
+  ],
+  "rhythm": [
+    "Turn neighbouring units a quarter turn. Follow one strip diagonally to see it duck under the next strand and resurface.",
+    "相邻单元各转四分之一周。顺着斜向的一条草带，看它从旁边的草带下穿过，又重新露面。"
+  ],
+  "sources": [
+    [
+      "China ICH · Xuhang weaving",
+      "中国非遗网 · 徐行草编",
+      "https://www.ihchina.cn/project_details/14098.html"
+    ],
+    [
+      "Shanghai · Jiading artisans",
+      "上海市政府 · 进博会上的嘉定非遗",
+      "https://www.shanghai.gov.cn/nw15343/20251107/911ac923b47b48e0ac34b67fee07e5ec.html"
+    ]
+  ],
+  "photos": [
+    [
+      "Atlas photo collection · Xuhang",
+      "文化地图图片资料 · 徐行草编",
+      "2020_0515_a447c7b7j00qac2hu003xd200u000k0g008d005k.jpg",
+      "",
+      "Study copy",
+      ""
+    ]
+  ],
+  "inset": [
+    "A strip passes below",
+    "一条草茎从下穿过"
+  ]
+}

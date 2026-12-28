@@ -34,6 +34,21 @@ export function generatePalette({icons,colorMode='harmonious',seed=0}){
   background=hex(bh,Math.min(bs,.42),clamp(bl+(rng()-.5)*.055,.89,.97));
   const anchors=[];
   for(const p of sources){const readableOptions=p.colors.filter(c=>contrast(c,background)>=3);const distinct=readableOptions.filter(c=>anchors.every(a=>distance(a,c)>=28));const options=distinct.length?distinct:readableOptions;anchors.push(options[Math.floor(rng()*options.length)]||p.colors[0]);}
+  // A new study can share two near-identical pigments with an earlier icon.
+  // If one source would be lost, try the remaining printable shades together.
+  if(colorMode==='authentic' && unique(anchors).length<anchors.length && icons.some(icon=>icon.element && icon.id!=='siu-mai')){
+   const options=sources.map((p,i)=>[...new Set([anchors[i],...p.colors])].filter(c=>contrast(c,background)>=3));
+   function assign(index){
+    if(index===options.length)return true;
+    for(const color of options[index]){
+     if(anchors.slice(0,index).some(other=>distance(other,color)<28))continue;
+     anchors[index]=color;
+     if(assign(index+1))return true;
+    }
+    return false;
+   }
+   assign(0);
+  }
   const pool=unique([...anchors,...sourcePool.filter(c=>contrast(c,background)>=3)]);
   // Choose distinct source representatives instead of concatenating every swatch.
   const chosen=unique(anchors);

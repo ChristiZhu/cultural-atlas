@@ -1,0 +1,132 @@
+{
+  "id": "jingpo-knife",
+  "city": "dehong",
+  "item": "Jingpo Knife",
+  "category": "craft",
+  "element": "dehong / Jingpo Knife",
+  "row": null,
+  "name": [
+    "Jingpo Knife",
+    "景颇刀"
+  ],
+  "palette": [
+    "#52372C",
+    "#DCB67F",
+    "#776148"
+  ],
+  "mode": [
+    "horizontal",
+    "vertical",
+    "weak"
+  ],
+  "patterns": [
+    "diagonal",
+    "half-drop",
+    "grid"
+  ],
+  "layout": 2,
+  "crop": [
+    0.4,
+    0.57,
+    0.46
+  ],
+  "short": [
+    "Jingpo Knife",
+    "景颇刀"
+  ],
+  "place": [
+    "Mangshi, Dehong · Hilt study",
+    "德宏芒市 · 刀柄研究"
+  ],
+  "hook": [
+    "Where the hand rests",
+    "掌心停留的地方"
+  ],
+  "caption": [
+    "Hilt detail, Yunnan Provincial Museum, Kunming",
+    "昆明云南省博物馆藏品的柄部细节"
+  ],
+  "caption2": [
+    "Ornament ends where the smooth grip begins.",
+    "纹饰到光滑的握持处便停下来。"
+  ],
+  "story": [
+    "In Xishan township, the Jingpo museum displays long knives alongside woven cloth, baskets and wooden drums. The grouping places an individual object among the materials of everyday and ceremonial life.",
+    "芒市西山乡景颇族博物馆把长刀与织锦、竹编器具、木鼓一同展出。放在这些物件之间，一把刀也显露出它与日常生活和礼俗的联系。"
+  ],
+  "context": [
+    "A separate collection from Mangshi records a wooden sheath bound in rattan and a ceremonial knife with a bamboo handle. The ornate grip shown here is one example among several ways to finish a hilt.",
+    "另一组采自芒市的馆藏记录了藤篾缠绕的木鞘和带竹节柄的礼刀。眼前这件装饰繁密的握柄，只是诸多柄部处理方式之一。"
+  ],
+  "status": [
+    "The map names a Jingpo knife. The workbook’s Achang Husa forging entry identifies another tradition. Its project number and heritage status stay with that entry.",
+    "地图标注景颇刀。资料表中的阿昌族户撒刀锻制技艺另有所指，因此保留各自归属，不借用其编号和非遗认定。"
+  ],
+  "study": [
+    "A pause in the ornament",
+    "纹样中的停顿"
+  ],
+  "material": [
+    "The museum photograph records a historic ivory grip with dark metal fittings. A narrow collar makes the change in material abrupt. The rounded end closes the sequence with a heavier shape.",
+    "馆藏照片记录了一件旧藏象牙柄器物，柄端有深色金属装具。窄箍把材质的变化清楚隔开，圆厚的末端收住整段轮廓。"
+  ],
+  "observation": [
+    "Light travels across the pale surface in a single band. On the dark relief it breaks into tiny highlights. Those two different reflections describe the parts even when colour is removed.",
+    "亮光在浅色握柄上连成一带，到了深色浮雕处却碎成许多小点。即使去掉颜色，两种反光仍能分出部件。"
+  ],
+  "extraction": [
+    "Rotate the photograph’s diagonal into a horizontal profile. Stop at the decorated collars. The contrast between rough and smooth gives the handle its identity.",
+    "把照片中的斜线转成水平侧影，截取两端装具及中间握柄。粗糙与平滑的反差正是辨认这件柄部的线索。"
+  ],
+  "modules": [
+    "Pommel / Grip / Collars",
+    "柄首 / 握柄 / 柄箍"
+  ],
+  "colourNames": [
+    "Patina / Grip / Metal",
+    "旧色 / 柄色 / 金属"
+  ],
+  "construction": [
+    "Set a pale interval between two dark cuffs. Give the end disc a short neck and cut opposed chevrons into the metal bands. Keep the centre unmarked.",
+    "两段深色套箍之间留出浅色间隔。圆形柄首先接短颈，金属带内切出相向折纹。握柄中央保持素净。"
+  ],
+  "level": [
+    "High abstraction. The symbol isolates the hilt of this particular museum object. Other Jingpo knives can have entirely different grips.",
+    "高度抽象。符号只取这件馆藏品的柄部。其他景颇刀的手柄可以完全不同。"
+  ],
+  "rhythm": [
+    "Stagger the rows so one heavy end sits over an unmarked grip. The space between collars gives the repeat a measured pause.",
+    "错行排列，让厚重的柄首落在下一行的素面上方。两箍之间的空白使节奏有了停顿。"
+  ],
+  "sources": [
+    [
+      "Yunnan Net · Xishan Museum",
+      "云南网 · 西山乡景颇族博物馆",
+      "https://minzu.yunnan.cn/system/2025/03/04/033408411.shtml"
+    ],
+    [
+      "Academia Sinica · Sheathed knife",
+      "中研院民族所 · 带鞘长刀",
+      "https://openmuseum.tw/muse/digi_object/dc91946481ecb048ef64b697a19837a8"
+    ],
+    [
+      "Academia Sinica · Ceremonial knife",
+      "中研院民族所 · 礼刀",
+      "https://mioe.openmuseum.tw/muse/digi_object/1d578fc168516e36da3a96ca2992b1ba"
+    ]
+  ],
+  "photos": [
+    [
+      "Gary Todd",
+      "Gary Todd",
+      "Ivory Handle Sword of Jingpo (9965264354).jpg",
+      "https://commons.wikimedia.org/wiki/File:Ivory_Handle_Sword_of_Jingpo_%289965264354%29.jpg",
+      "CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "inset": [
+    "Relief, plain, relief",
+    "繁、素、繁"
+  ]
+}

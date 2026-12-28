@@ -1,0 +1,135 @@
+{
+  "id": "chunyang",
+  "city": "taiyuan",
+  "item": "Chunyang Palace",
+  "category": "architecture",
+  "element": "TY-A-001",
+  "row": 2,
+  "name": [
+    "Chunyang Palace",
+    "纯阳宫"
+  ],
+  "palette": [
+    "#8C342C",
+    "#B5A87A",
+    "#26655B"
+  ],
+  "mode": [
+    "horizontal",
+    "vertical",
+    "strong"
+  ],
+  "patterns": [
+    "grid",
+    "diamond",
+    "half-drop"
+  ],
+  "layout": 1,
+  "crop": [
+    0.49,
+    0.54,
+    0.55
+  ],
+  "short": [
+    "Chunyang Palace",
+    "纯阳宫"
+  ],
+  "place": [
+    "Qifeng Street · Taiyuan",
+    "太原 · 起凤街"
+  ],
+  "hook": [
+    "The street fits in an arch",
+    "一拱框住街景"
+  ],
+  "caption": [
+    "Street gate with a double roof and a red wall",
+    "起凤街上的重檐红墙宫门"
+  ],
+  "caption2": [
+    "An interior corridor changes the pace of the walk.",
+    "进入回廊，脚步的节奏随之改变。"
+  ],
+  "story": [
+    "This Daoist complex honoured Lü Dongbin. Its courtyards were repaired and enlarged in the Ming and Qing periods. The street gate in the photograph is a later addition, built after 1949.",
+    "纯阳宫原为供奉吕洞宾的道观。明清两代曾重修、扩建院落。照片中临街的宫门年代较晚，建于1949年以后。"
+  ],
+  "context": [
+    "A visitor crosses the threshold from a bright square into a sequence of enclosed spaces. Further in, the Jiugong Bagua courtyard replaces the single forward view with several possible directions.",
+    "从开阔明亮的广场跨进门槛，眼前变成一重重围合的院落。继续前行，到了九宫八卦院，单一的前进方向分化成多条视线。"
+  ],
+  "status": [
+    "Chunyang Palace is a nationally protected historic site. The Shanxi Museum of Ancient Architecture took up residence here in 2020.",
+    "纯阳宫是全国重点文物保护单位。2020年，山西古建筑博物馆落户于此。"
+  ],
+  "study": [
+    "A passage cut from red",
+    "从红墙里切出通道"
+  ],
+  "material": [
+    "Two tiers of tiled eaves shade the red facade. A rectangular name plaque sits directly above the stone arch. The flat plaque makes the change from straight wall to curved opening easy to see.",
+    "双层瓦檐给红色正面投下阴影。长方形匾额高悬在石拱正上方。平直的匾额衬得拱洞的曲线尤其分明。"
+  ],
+  "observation": [
+    "Inside the gate, shafts of light divide the covered walk into bays. Think of each opening as a frame. Step sideways and a new piece of wall slips inside it.",
+    "门内的光线把长廊分成一格一格。把每个开口看成画框，向侧面迈一步，框中便换了一段墙。"
+  ],
+  "extraction": [
+    "Choose the arch and a narrow strip of wall on either side. Carry the empty centre all the way to the baseline so the gate remains open.",
+    "选取拱洞及两侧窄墙。把中央空白一直贯通到底边，让门保持敞开。"
+  ],
+  "modules": [
+    "Wall / Arch ring / Plaque",
+    "墙体 / 拱券 / 匾额"
+  ],
+  "colourNames": [
+    "Red wall / Masonry / Green tile",
+    "红墙 / 石券 / 绿瓦"
+  ],
+  "construction": [
+    "Start with a square-ended block. Remove a half circle on two straight legs. Repeat the curve outside the opening and suspend a short bar above it.",
+    "从平直墙块中切去一个下接直边的半圆。沿洞口外侧再描一重弧线，在上方悬一枚短匾。"
+  ],
+  "level": [
+    "High abstraction. The opening does most of the work. The paired eaves are compressed into a single cap with turned tips.",
+    "高度抽象。以门洞为主角，把重檐压缩成两端微翘的顶盖。"
+  ],
+  "rhythm": [
+    "Repeat on one baseline. The white intervals read as a run of open gates before the darker wall becomes apparent.",
+    "沿同一基线连续排列。先看到的是一列敞开的白色门洞，随后才看出深色的墙体。"
+  ],
+  "sources": [
+    [
+      "Taiyuan Culture and Tourism",
+      "太原市文化和旅游局 · 纯阳宫",
+      "https://www.tylyhy.cn/wenlvzixun/1581852230667427842.html"
+    ],
+    [
+      "Shanxi museum guide · Courts",
+      "山西古建筑博物馆三绝介绍",
+      "https://www.sina.cn/news/detail/5295163123434660.html"
+    ]
+  ],
+  "photos": [
+    [
+      "DukeAnt",
+      "DukeAnt",
+      "纯阳宫 (太原).jpg",
+      "https://commons.wikimedia.org/wiki/File:%E7%BA%AF%E9%98%B3%E5%AE%AB_%28%E5%A4%AA%E5%8E%9F%29.jpg",
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "Bgcloud",
+      "Bgcloud",
+      "太原纯阳宫回廊.jpg",
+      "https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E5%8E%9F%E7%BA%AF%E9%98%B3%E5%AE%AB%E5%9B%9E%E5%BB%8A.jpg",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "inset": [
+    "The arch is a void",
+    "从墙里挖去半圆"
+  ]
+}

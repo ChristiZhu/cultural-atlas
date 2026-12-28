@@ -35,3 +35,14 @@ assert.equal(readPatternDraft(storage,saved.key,icons),null);
 assert.equal(readPatternDraft({getItem:()=>'{bad json'},'key',icons),null);
 assert.equal(readPatternDraft({getItem:()=>{throw Error('Storage blocked');}},'key',icons),null);
 console.log('PASS: contextual Back, direct-entry fallbacks, browser history, exact draft restoration and corrupt storage.');
+
+for(const hash of ['#map/guangzhou/siu-mai','#library/siu-mai','#community/11111111-1111-1111-1111-111111111111/siu-mai']){
+ const route=routeFromHash(hash);
+ assert.equal(route.archive,'siu-mai');assert.equal(routeHash(route),hash);
+}
+assert.equal(routeFromHash('#map/beijing/siu-mai').archive,undefined);
+assert.equal(backTarget({scene:'map',trail:[{scene:'community'}]}).scene,'corkboard');
+for(const scene of ['community','about']){
+ const fromGallery=nextEntry({scene,trail:[]},'library','guangzhou');
+ assert.equal(backTarget(fromGallery).scene,'corkboard');
+}

@@ -1,0 +1,135 @@
+{
+  "id": "door-gods",
+  "city": "taiyuan",
+  "item": "Door Gods",
+  "category": "craft",
+  "element": "TY-C-005",
+  "row": 18,
+  "name": [
+    "Woodblock New Year Prints",
+    "木版年画"
+  ],
+  "palette": [
+    "#943439",
+    "#E6B566",
+    "#295773"
+  ],
+  "mode": [
+    "horizontal",
+    "vertical",
+    "strong"
+  ],
+  "patterns": [
+    "grid",
+    "half-drop",
+    "diamond"
+  ],
+  "layout": 3,
+  "crop": [
+    0.52,
+    0.29,
+    0.48
+  ],
+  "short": [
+    "Door Gods",
+    "门神年画"
+  ],
+  "place": [
+    "Taiyuan · Woodblock New Year prints",
+    "太原 · 木版年画"
+  ],
+  "hook": [
+    "Two glances meet at a door",
+    "门缝两边的目光"
+  ],
+  "caption": [
+    "Guan Sheng, a door print used for comparison",
+    "对照图版 · 门神关胜"
+  ],
+  "caption2": [
+    "Hua Rong at left, Guan Sheng at right.",
+    "左为花荣，右为关胜。"
+  ],
+  "story": [
+    "At New Year a pair of guardian prints can make the two leaves of a door into a single picture. One figure looks across the join. The second looks back. Opening the door interrupts the exchange.",
+    "过年时，一对门神画能把两扇门合成一幅画。一位望向门缝，对面的一位回望。开门的一刻，两道目光便暂时分开。"
+  ],
+  "context": [
+    "A Taiyuan exhibition at the Great Guandi Temple brought historic printing blocks into view. They recall a practical fact about paired images. The print reverses what the carver sees on the block.",
+    "太原大关帝庙的年画展让人看见了旧印版。成对的门神画背后藏着一个实际问题，印到纸上的方向正好与刻版时相反。"
+  ],
+  "status": [
+    "Shanxi’s listed Pingyang tradition is centred in the south of the province. These comparison prints have no verified Taiyuan workshop attribution.",
+    "列入国家级非遗的平阳木版年画以晋南为中心。这里的对照图版尚无可考的太原作坊署名。"
+  ],
+  "study": [
+    "The cut becomes white",
+    "刻掉的地方留白"
+  ],
+  "material": [
+    "Raised lines accept ink while the cut-away wood leaves the paper clear. A key block can establish the outlines before further colours enter. The boldest edges have to read from across a courtyard.",
+    "凸起的线条着墨，刻去的木面在纸上留白。墨线版可以先定轮廓，再施加其他颜色。最粗的边线隔着院子也要看得清。"
+  ],
+  "observation": [
+    "Compare the headgear and the falling hems. On both figures a strong diagonal turns the body inwards. Red and blue change places across the pair.",
+    "比较两张图的冠帽和下垂的衣摆。各有一道有力的斜线把身体转向内侧。红、蓝色块也在两幅之间交换位置。"
+  ],
+  "extraction": [
+    "Reverse the order of the two references so the profiles face one another. Keep the high plumes, sloping shoulders and the narrow channel left by the door seam.",
+    "把两张对照图调换左右，让侧脸相对。截取高起的翎饰、斜肩和门缝留出的一道窄槽。"
+  ],
+  "modules": [
+    "Caps / Robes / Seam",
+    "冠帽 / 袍袖 / 门缝"
+  ],
+  "colourNames": [
+    "Vermilion / Paper / Blue",
+    "朱红 / 纸色 / 蓝彩"
+  ],
+  "construction": [
+    "Reflect a stepped shoulder around a vertical slit. Fold a small triangle out of each inside edge. Two tapering strokes recall the printed robe borders.",
+    "以竖缝为轴镜映阶梯状的肩线，在两侧内缘各折出小三角。两道渐细斜线取自印画的衣缘。"
+  ],
+  "level": [
+    "High abstraction. The two profiles form one module. Their opposing angles keep the doorway readable at a small scale.",
+    "高度抽象。两道相对的轮廓组成一个单元，缩小后仍能读出门扇的开合。"
+  ],
+  "rhythm": [
+    "Line up the central seams. The wider space between pairs acts like the wall between adjacent doors.",
+    "把门缝上下对齐。每对之间留宽一些，仿佛两扇门之间的一段墙。"
+  ],
+  "sources": [
+    [
+      "China ICH · Pingyang prints",
+      "中国非遗网 · 平阳木版年画",
+      "https://www.ihchina.cn/project_details/14156"
+    ],
+    [
+      "China News · Taiyuan exhibition",
+      "中新网 · 太原大关帝庙年画展",
+      "https://www.chinanews.com/sh/2026/02-06/10567364.shtml"
+    ]
+  ],
+  "photos": [
+    [
+      "Unidentified artist",
+      "佚名",
+      "大刀关胜 门神.jpg",
+      "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%88%80%E5%85%B3%E8%83%9C_%E9%97%A8%E7%A5%9E.jpg",
+      "Public domain",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ],
+    [
+      "Unidentified artist",
+      "佚名",
+      "小李广花荣 门神.jpg",
+      "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E6%9D%8E%E5%B9%BF%E8%8A%B1%E8%8D%A3_%E9%97%A8%E7%A5%9E.jpg",
+      "Public domain",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ]
+  ],
+  "inset": [
+    "Block and impression",
+    "木版与印纸反向"
+  ]
+}

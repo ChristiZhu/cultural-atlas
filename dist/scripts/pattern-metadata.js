@@ -1,6 +1,9 @@
+import {fieldBooks} from './field-books.js';
 /** Designer-curated interpretations of the cultural sources, not random RGB palettes. */
 const porcelain={background:'#F5EEDD',colors:['#245F95','#49AFC2','#B84D51','#D2A94F','#F1E1BE','#1B2F42'],derived:['#314F6B','#5B7270','#914B48','#88672E']};
+import {siuMai} from './siu-mai.js';
 const palettes={
+  dumpling:{background:'#FAF3DB',colors:[...siuMai.palette,'#90661E','#89410B'],derived:['#8B6008','#A47E1F']},
   tower:{background:'#F2EADF',colors:['#7A7774','#A8A5A1','#B98D8D','#8A6B63','#C5A45D'],derived:['#514C49','#975E6A','#806339','#636A68']},
   porcelain,
   food:{background:'#F7EEE0',colors:['#95734F','#B5745B','#8A6652','#976530'],derived:['#756047','#9A6352','#58674F','#846531']},
@@ -16,6 +19,7 @@ const descriptors={
   'porcelain-4':['curved','vertical','weak',[67,45],'porcelain',['diagonal','four-way','half-drop']],
   'porcelain-5':['horizontal','vertical','weak',[70,45],'porcelain',['half-drop','diagonal','four-way']],
   'porcelain-6':['vertical','vertical','strong',[57,59],'porcelain',['grid','half-drop','diamond']],
+  'siu-mai':['horizontal','vertical','weak',[76,64],'dumpling',['half-drop','grid','diagonal']],
   'har-gow':['horizontal','vertical','weak',[75,43],'food',['half-drop','diagonal','scatter']],
   'five-rams':['irregular','asymmetric','strong',[33,65.5],'stone',['scatter','diagonal','half-drop']],
   'porcelain-7':['radial','radial','none',[66.5,68],'porcelain',['diamond','grid','four-way']],
@@ -35,6 +39,14 @@ const descriptors={
   'beijing-rabbit':['vertical','vertical','strong',[57,71],'folk',['grid','half-drop','diamond']],
 };
 export function patternMetadata(id) {
+  const book=fieldBooks.find(entry=>entry.id===id);
+  if(book && !descriptors[id]){
+    const [shapeType,symmetry,directionality]=book.mode;
+    return {shapeType,symmetry,directionality,dimensions:book.dimensions,
+      source:book.element,svg:'./assets/pattern-icons/'+id+'.svg',
+      naturalPalette:{background:'#F6EFDE',colors:[...book.palette,...book.printShades],derived:book.printShades},
+      preferredPatterns:book.patterns};
+  }
   const [shapeType,symmetry,directionality,dimensions,palette,preferredPatterns]=descriptors[id];
   return {shapeType,symmetry,directionality,dimensions,source:palette==='porcelain'?'Guangcai enamel ornament':id,svg:`./assets/pattern-icons/${id}.svg`,naturalPalette:palettes[palette],preferredPatterns};
 }

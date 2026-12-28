@@ -6,7 +6,7 @@ export const uiZh={
 'COLOR MODE':'配色模式','Color mode':'配色模式','Authentic':'本真配色','Vivid':'鲜活配色','Harmonious':'和谐配色','Surprise Me':'惊喜配色','Palette':'色板','Shuffle Colors':'换组配色',
 'Choose 1–3 icons.':'请选择 1–3 个图标。','Choose up to 3 icons. Deselect one to try another.':'最多选择 3 个图标，取消一个后可选择其他图标。','Please try again — your selection is saved.':'请重试，你的选择已保留。',
 'The artwork could not load. Please try again.':'图像加载失败，请重试。','The archive could not load. Please try again.':'档案加载失败，请重试。','The download could not be prepared. Please try Save again.':'下载准备失败，请重新点击保存。',
-'Canton Tower':'广州塔','Five Rams Sculpture':'五羊石像','Har Gow (Steamed Shrimp Dumplings)':'虾饺','Cantonese Siu Mai':'广式烧卖','Guangzhou Painted Porcelain':'广彩瓷','Guangzhou Jade Carving':'广州玉雕',
+'Canton Tower':'广州塔','Five Rams Sculpture':'五羊石像','Har Gow (Steamed Shrimp Dumplings)':'虾饺','Cantonese Siu Mai':'干蒸烧卖','Previous page':'上一页','Next page':'下一页','Guangzhou Painted Porcelain':'广彩瓷','Guangzhou Jade Carving':'广州玉雕',
 'Temple of Heaven':'天坛','Forbidden City':'故宫','Rolling Donkey Rice Cake':'驴打滚','Beijing Roast Duck':'北京烤鸭','Beijing Rabbit God':'北京兔儿爷','Beijing Kite Making':'北京风筝制作技艺',
 'Oriental Pearl Tower':'东方明珠塔','Yuyuan Garden':'豫园','Eight Treasure Duck':'八宝鸭','Pan-Fried Pork Buns':'生煎包','Jinshan Peasant Painting':'金山农民画','Xuhang Straw Weaving':'徐行草编',
 'Yongzuo Temple (Twin Pagoda Temple)':'永祚寺（双塔寺）','Chunyang Palace':'纯阳宫','Youmian Kaolao Lao (Rolled Oat Noodles)':'莜面栲栳栳','Taiyuan Knife-cut Noodles':'太原刀削面','Taiyuan Paper Cutting':'太原剪纸','Woodblock New Year Prints':'木版年画',

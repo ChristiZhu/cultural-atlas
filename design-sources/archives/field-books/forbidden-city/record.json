@@ -1,0 +1,135 @@
+{
+  "id": "forbidden-city",
+  "city": "beijing",
+  "item": "Forbidden City",
+  "category": "architecture",
+  "element": "BJ-A-001",
+  "row": 2,
+  "name": [
+    "Forbidden City",
+    "故宫"
+  ],
+  "palette": [
+    "#973B2B",
+    "#E2AE46",
+    "#254D52"
+  ],
+  "mode": [
+    "horizontal",
+    "vertical",
+    "strong"
+  ],
+  "patterns": [
+    "half-drop",
+    "grid",
+    "diamond"
+  ],
+  "layout": 2,
+  "crop": [
+    0.53,
+    0.32,
+    0.58
+  ],
+  "short": [
+    "Forbidden City",
+    "故宫"
+  ],
+  "place": [
+    "Hall of Supreme Harmony · Outer Court",
+    "北京 · 紫禁城外朝太和殿"
+  ],
+  "hook": [
+    "The width of an audience",
+    "朝会的宽度"
+  ],
+  "caption": [
+    "Taihe Dian seen from the approach",
+    "从丹陛前仰望太和殿"
+  ],
+  "caption2": [
+    "Lattice panels and red columns under the eaves.",
+    "檐下的朱柱与菱花格扇。"
+  ],
+  "story": [
+    "The main ceremonial hall stood here in 1420 under the name Fengtian. Fire and rebuilding changed it repeatedly. The form seen today dates to a reconstruction under the Kangxi emperor in 1695.",
+    "1420年，这座大殿以奉天殿之名建成。此后屡经火灾与重建。今天所见的形制来自清康熙三十四年，即1695年的重建。"
+  ],
+  "context": [
+    "Important state ceremonies drew the court to this raised platform. An approaching visitor sees the long roofline first. Only at close range does the rhythm of the individual doors take over.",
+    "重大典礼将群臣汇聚在高台前。由远而近，视线先被绵长的屋脊吸引，到近处才逐渐分辨出一道道门扇的节奏。"
+  ],
+  "status": [
+    "The Forbidden City forms the Beijing part of the UNESCO World Heritage property shared with the imperial palace in Shenyang.",
+    "故宫是世界遗产“北京和沈阳的明清皇家宫殿”的北京部分。"
+  ],
+  "study": [
+    "A roof stretched sideways",
+    "向两翼伸展的屋顶"
+  ],
+  "material": [
+    "The hall spans eleven bays across the front. Its double-eaved hipped roof extends beyond the outer columns. A broad stone platform carries this timber frame high above the court.",
+    "太和殿正面面阔十一间。重檐庑殿顶向外出挑，伸到檐柱之外。宽阔的石台将整座木构大殿托出庭院。"
+  ],
+  "observation": [
+    "A band of painted brackets separates ochre tiles from red pillars. Below, the lattice repeats at a smaller interval. The same facade offers three scales of detail.",
+    "彩画斗栱在黄瓦与朱柱之间形成一条深色带。下方格扇的菱花纹又以更小的间隔反复出现，同一立面有三种细部尺度。"
+  ],
+  "extraction": [
+    "Select the middle of the front elevation. Keep the straight high ridge and the two lifted tips. The lower roof shadows the row of door openings.",
+    "截取正立面中段，留下平直的正脊与两端翘起的檐角。下层屋檐在一排门洞上投下阴影。"
+  ],
+  "modules": [
+    "Ridge / Eaves / Bays",
+    "屋脊 / 重檐 / 开间"
+  ],
+  "colourNames": [
+    "Column / Roof tile / Bracket",
+    "朱柱 / 黄瓦 / 斗栱"
+  ],
+  "construction": [
+    "Mirror one sloping hip around the axis. Draw a longer, flatter band below. Cut the post intervals out of one block and lead the centre stair forward.",
+    "沿中轴镜映一侧斜脊，下方再叠一条更长、更平的檐带。从方块中切出柱间，中央踏道向前伸出。"
+  ],
+  "level": [
+    "Medium abstraction. Three central openings take the place of the full facade. The double roof sets the scale.",
+    "中度抽象。以中间三道开口代替整列门扇，以双层檐确定宽高关系。"
+  ],
+  "rhythm": [
+    "Shift every second row by half a facade. Each central stair now descends towards the space between two ridges.",
+    "隔行横移半个立面。每道中央踏阶正好对准下一行两道屋脊间的空隙。"
+  ],
+  "sources": [
+    [
+      "The Palace Museum · Taihe Dian",
+      "故宫博物院 · 太和殿",
+      "https://www.dpm.org.cn/explore/building/236465.html"
+    ],
+    [
+      "UNESCO · Imperial palaces",
+      "联合国教科文组织 · 明清皇宫",
+      "https://whc.unesco.org/en/list/439"
+    ]
+  ],
+  "photos": [
+    [
+      "Gisling",
+      "Gisling",
+      "Hall of Supreme Harmony.JPG",
+      "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony.JPG",
+      "CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ],
+    [
+      "KQuhen",
+      "KQuhen",
+      "Beijing Forbidden City 2011 02.jpg",
+      "https://commons.wikimedia.org/wiki/File:Beijing_Forbidden_City_2011_02.jpg",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "inset": [
+    "Eleven bays across",
+    "正面十一间"
+  ]
+}

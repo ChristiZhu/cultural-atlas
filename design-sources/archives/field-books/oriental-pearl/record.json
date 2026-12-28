@@ -1,0 +1,135 @@
+{
+  "id": "oriental-pearl",
+  "city": "shanghai",
+  "item": "Oriental Pearl Tower",
+  "category": "architecture",
+  "element": "SH-A-002",
+  "row": 3,
+  "name": [
+    "Oriental Pearl Tower",
+    "东方明珠塔"
+  ],
+  "palette": [
+    "#973E66",
+    "#C0A2A8",
+    "#4B6270"
+  ],
+  "mode": [
+    "vertical",
+    "vertical",
+    "strong"
+  ],
+  "patterns": [
+    "half-drop",
+    "grid",
+    "diamond"
+  ],
+  "layout": 3,
+  "crop": [
+    0.5,
+    0.68,
+    0.52
+  ],
+  "short": [
+    "Oriental Pearl Tower",
+    "东方明珠塔"
+  ],
+  "place": [
+    "Lujiazui · East bank of the Huangpu",
+    "浦东陆家嘴 · 黄浦江东岸"
+  ],
+  "hook": [
+    "A skyline made of beads",
+    "把珠子串进天际线"
+  ],
+  "caption": [
+    "The tower from below, Pudong",
+    "从浦东塔下仰望"
+  ],
+  "caption2": [
+    "The columns pass behind the round observation decks.",
+    "圆形观光层后，筒体继续向上延伸。"
+  ],
+  "story": [
+    "Across the Huangpu from the Bund, the Oriental Pearl opened in 1994. A television tower took on a second job. Its silhouette gave people on the old riverfront a way to pick out Lujiazui at a glance.",
+    "1994年，东方明珠在外滩对岸开放。除了广播电视发射，它还为老城沿江的人们提供了一个一眼就能认出陆家嘴的标记。"
+  ],
+  "context": [
+    "At street level, the great supports frame fragments of sky. Higher up, visitors look out from enclosed decks to see a bend in the river that is hard to grasp from the pavement.",
+    "在地面，粗壮的支撑把天空切成几块。登上观光层，沿街走时难以看清的黄浦江弯道才完整地展现在眼前。"
+  ],
+  "status": [
+    "The 468-metre tower is a modern broadcasting and visitor landmark. Its tourism rating describes the attraction and its services.",
+    "这座高468米的现代广播电视塔也向游客开放。景区等级说明其旅游服务属性。"
+  ],
+  "study": [
+    "Weight on a thin line",
+    "细线托起大球"
+  ],
+  "material": [
+    "From below, splayed legs meet the first major sphere. Long vertical tubes carry the eye up to another. A slender mast extends above the last observation space.",
+    "仰看时，斜撑在下方的大球体汇合，长筒体把视线带向上面的球体。一根细长天线从最高的观光空间继续伸出。"
+  ],
+  "observation": [
+    "The cladding breaks a reflection into small facets. At a distance the eye joins them up again as a pink belt across a curved surface.",
+    "表皮把倒影分成许多小面。退远几步，这些面又在弧形表面上连成一道粉红色的带子。"
+  ],
+  "extraction": [
+    "Keep the lower and upper spheres and the much smaller tip. Leave a long clear interval between the two large circles so the vertical supports remain legible.",
+    "取下球、上球与最小的顶端球体。两个大圆之间要留足距离，让竖向支撑清楚可见。"
+  ],
+  "modules": [
+    "Spheres / Spine / Struts",
+    "球体 / 筒身 / 斜撑"
+  ],
+  "colourNames": [
+    "Glazing / Pearl / Steel",
+    "玻璃 / 珠光 / 钢灰"
+  ],
+  "construction": [
+    "Thread three circles of unequal diameter onto one axis. Open a slit down the shaft and brace the lowest sphere with a pair of spreading legs.",
+    "直径不同的三个圆串在同一中轴上。筒身切开一道细缝，下球两侧各接一条向外张开的斜撑。"
+  ],
+  "level": [
+    "High abstraction. Three selected spheres preserve the change of scale. The smaller intermediate pods disappear.",
+    "高度抽象。以三个主要球体保留尺度变化，省去中间的小型舱体。"
+  ],
+  "rhythm": [
+    "Stand the towers upright and shift the next row halfway across. A slim mast can then rise between two broad supports.",
+    "塔身直立，下一行横移半格，纤细的天线便从两组宽阔的支架间升起。"
+  ],
+  "sources": [
+    [
+      "Shanghai · Opening and visitors",
+      "上海市政府 · 东方明珠迎客记",
+      "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240930/57966196af434811aec2d86ba75fc7a6.html"
+    ],
+    [
+      "Shanghai · Broadcast tower",
+      "上海市政府 · 东方明珠塔",
+      "https://english.shanghai.gov.cn/en-ScenicSpots/20231205/19a5f5184eca45728fd57a4d4c8efc61.html"
+    ]
+  ],
+  "photos": [
+    [
+      "Jordiferrer",
+      "Jordiferrer",
+      "Oriental Pearl Tower - 2007 - 01.JPG",
+      "https://commons.wikimedia.org/wiki/File:Oriental_Pearl_Tower_-_2007_-_01.JPG",
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "Gary Todd",
+      "Gary Todd",
+      "2010 Oriental Pearl Tower, Shanghai 01.jpg",
+      "https://commons.wikimedia.org/wiki/File:2010_Oriental_Pearl_Tower%2C_Shanghai_01.jpg",
+      "CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "inset": [
+    "Three scales on a line",
+    "一轴三种尺度"
+  ]
+}

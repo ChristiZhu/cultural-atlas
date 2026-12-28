@@ -1,5 +1,8 @@
+import {readArchive} from './archive-reading.js';
 import {artworkURL,getLanguage,t} from './i18n.js';
 import { iconDisplayName } from './icon-names.js';
+import {fieldBooks} from './field-books.js';
+const illustrated=id=>id==='siu-mai'||fieldBooks.some(book=>book.id===id);
 import { newArchiveCatalog } from './archive-entries.js';
 /** A transparent fixed stage with Figma-normalized covers and two-sided pages. */
 const base = './assets/archive/';
@@ -49,6 +52,14 @@ export function createArchive(dialog,{onClose,onRestore}) {
   const hit=dialog.querySelector('.archive-hit'),cursor=dialog.querySelector('.archive-cursor');
   const previous=dialog.querySelector('[data-page="previous"]'),next=dialog.querySelector('[data-page="next"]'),cover=dialog.querySelector('[data-page="cover"]');
   const status=dialog.querySelector('.archive-status'),atlas=document.querySelector('#atlas');
+  const single=matchMedia('(max-width:700px) and (orientation:portrait)');
+  const transcript=dialog.querySelector('.archive-transcript');
+  function updateTranscript(){
+    if(!transcript)return;
+    transcript.hidden=!illustrated(book.id);
+    if(transcript.hidden)transcript.replaceChildren();
+    else readArchive(transcript,book.id);
+  }
   // Retain decoded image elements, not just promises, throughout the map session.
   const decoded=new Map(),preloads=new Map(),animations=new Set();
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
@@ -113,7 +124,8 @@ export function createArchive(dialog,{onClose,onRestore}) {
   function paint(page){
     const prepared=decoded.get(cacheKey(page.file)).image;
     if(art!==prepared){prepared.className='archive-art';prepared.removeAttribute('style');art.replaceWith(prepared);art=prepared;}
-    art.alt=`${t(book.title)}. ${t(page.label)}. ${t('Original Figma archive artwork.')}`;
+    dialog.dataset.archive=book.id;
+    art.alt=illustrated(book.id)?`${t(book.title)}. ${t(page.label)}.`:`${t(book.title)}. ${t(page.label)}. ${t('Original Figma archive artwork.')}`;
     dialog.dataset.bookState=page.key;
     previous.hidden=next.hidden=isCover(page);cover.hidden=!isCover(page);
     cover.disabled=book.pages.length===1;
@@ -154,11 +166,19 @@ export function createArchive(dialog,{onClose,onRestore}) {
 
   async function turn(target){
     if(!dialog.open||!book||busy||target<0||target>=book.pages.length||target===index)return;
+    // On narrow screens traverse both halves of the same high-resolution plate.
+    if(single.matches&&!isCover(book.pages[index])){
+      const right=dialog.dataset.leaf==='right';
+      if((target>index&&!right)||(target<index&&right)){
+        dialog.dataset.leaf=right?'left':'right';return;
+      }
+    }
     const ticket=generation,old=book.pages[index],page=book.pages[target],forward=target>index;
     setBusy(true);
     try{
       await bounded(preload(book.id),35000,session.signal);if(ticket!==generation)return;
-      if(reduced.matches)paint(page);
+      if(single.matches)dialog.dataset.leaf=forward?'left':'right';
+      if(reduced.matches||single.matches)paint(page);
       else if(old.key==='BACK_COVER'){
         // Both cover faces use the same crop and dimensions for the full 180° flip.
         const leaf=sheet(old,'cover');leaf.style.transformOrigin='center';leaf.append(face(page,'cover',true));
@@ -231,7 +251,7 @@ export function createArchive(dialog,{onClose,onRestore}) {
       finally{
         cleanupTurn();dialog.close();atlas.inert=false;delete atlas.dataset.archiveOpen;
         dialog.dataset.presentation='closed';setBusy(false);closing=null;
-        onRestore?.();document.querySelector('.map-viewport')?.focus({preventScroll:true});
+        onRestore?.();if(document.querySelector('#atlas')?.dataset.screen==='map')document.querySelector('.map-viewport')?.focus({preventScroll:true});
         if(notify)onClose?.();
       }
     })();
@@ -239,6 +259,7 @@ export function createArchive(dialog,{onClose,onRestore}) {
   }
   dialog.addEventListener('pointermove',event=>{
     if(closing){hideCursor();return;}
+    if(event.target.closest('.language-switcher')){hideCursor();return;}
     const button=event.target.closest('[data-page]');
     const kind=(button?.disabled||busy&&button)?null:button?.dataset.page==='previous'?'previous':button?'next':event.target.closest('.archive-hit')?null:'exit';
     if(!kind){hideCursor();return;}
@@ -267,6 +288,21 @@ export function createArchive(dialog,{onClose,onRestore}) {
   });
   previous.addEventListener('click',()=>turn(index-1));next.addEventListener('click',()=>turn(index+1));
   cover.addEventListener('click',()=>turn(index===book.pages.length-1?0:1));
+  globalThis.addEventListener?.('atlas:language',async()=>{
+    if(!dialog.open)return;
+    const ticket=++generation;
+    session.abort();session=new AbortController();cleanupTurn();setBusy(true);
+    try{
+      await load(book.pages[index].file);
+      if(ticket!==generation)return;
+      paint(book.pages[index]);updateTranscript();
+      // Switching locale briefly disables the focused button. Keep arrow-key
+      // navigation in the book if the browser moved focus to the document.
+      if(!dialog.contains(document.activeElement))dialog.focus({preventScroll:true});
+      void preload(book.id).catch(()=>{});
+    }catch{if(ticket===generation)status.textContent=t('This page could not load. Please try again.');}
+    finally{if(ticket===generation)setBusy(false);}
+  });
   return {get isOpen(){return dialog.open||!!opening;},close,preload,
     open(id){
       if(!catalog[id])return Promise.resolve(false);
@@ -280,7 +316,7 @@ export function createArchive(dialog,{onClose,onRestore}) {
           preload(id).catch(()=>{});
           await bounded(load(selected.pages[0].file),35000,session.signal);
           if(ticket!==generation)return false;
-          book={...selected,id};index=0;cleanupTurn();setBusy(true);
+          book={...selected,id};index=0;dialog.dataset.leaf='left';updateTranscript();cleanupTurn();setBusy(true);
           stage.removeAttribute('style');backdrop.removeAttribute('style');
           paint(book.pages[0]);hideCursor();dialog.dataset.presentation='opening';
           atlas.inert=true;atlas.dataset.archiveOpen='true';dialog.showModal();

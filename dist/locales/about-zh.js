@@ -1,5 +1,6 @@
 /** About copy, paired with the supplied English editorial text. */
 export const aboutZh={
+  "Community Voices": "社区视角",
   "01 — INTRODUCTION": "01 — 项目介绍",
   "Every Place Has a Story. Every Symbol Holds a Meaning.": "每个地方都有故事，每个符号都承载意义。",
   "Culture lives in the places we inhabit, the traditions we practice, and the objects we create. From intricate porcelain patterns to everyday street food, each cultural element carries stories shaped by history, geography, and the people who give it meaning.": "文化存在于我们生活的地方、践行的传统，以及创造的物品之中。从精细的瓷器纹样到日常街头美食，每一种文化元素都承载着由历史、地域和赋予它意义的人们共同塑造的故事。",

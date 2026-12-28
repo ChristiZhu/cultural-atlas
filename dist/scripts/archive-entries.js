@@ -1,7 +1,10 @@
+import {fieldBooks} from './field-books.js';
 import { iconDisplayName } from './icon-names.js';
 
 /** Source item keys stay identical to the existing map artwork. */
 export const newArchiveEntries = [
+  ...fieldBooks.map(({id,city,item})=>({id,city,item})),
+  { id:'siu-mai', city:'guangzhou', item:'Siu Mai' },
   {
     "id": "eight-treasure-duck",
     "city": "shanghai",
@@ -58,6 +61,13 @@ export const archivesByCity = Object.freeze(
 );
 for (const entries of Object.values(archivesByCity)) Object.freeze(entries);
 
+export function archiveForIcon(icon){
+  if(icon.archive)return icon.archive;
+  return Object.entries(archivesByCity[icon.city]||{}).find(([source])=>{
+    const label=iconDisplayName(icon.city,source);
+    return icon.label===label||icon.label.startsWith(label+' motif');
+  })?.[1];
+}
 const pageSlots = [
   ['FRONT_COVER', 'front', 'Front cover'],
   ['SPREAD_01_02', '01-02', 'Pages 01–02'],

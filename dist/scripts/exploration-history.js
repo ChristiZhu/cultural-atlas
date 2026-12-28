@@ -1,13 +1,22 @@
+import {archivesByCity} from './archive-entries.js';
 /** Scene URLs and contextual return routes, using the application's native history. */
 const cityIds=['guangzhou','beijing','shanghai','dehong','taiyuan'];
 export const workflowScenes=['library','choose-icons','pattern-creating','pattern-preview','pattern-save','pattern-saved'];
 const routeScenes=['home','world','corkboard','map','about','community',...workflowScenes];
 export function routeFromHash(hash){
-  const [scene,cityId]=hash.replace(/^#/,'').split('/');
-  return {scene:routeScenes.includes(scene)?scene:'home',...(scene==='map'&&cityIds.includes(cityId)?{cityId}:{})};
+  const [scene,part,book]=hash.replace(/^#/,'').split('/');
+  const route={scene:routeScenes.includes(scene)?scene:'home'};
+  if(scene==='map'&&cityIds.includes(part))route.cityId=part;
+  if(scene==='community'&&/^[a-f0-9-]{36}$/i.test(part))route.detail=part;
+  const archive=scene==='library'?part:book;
+  const catalog=scene==='map'?[archivesByCity[part]]:scene==='library'||route.detail?Object.values(archivesByCity):[];
+  if(archive&&catalog.some(items=>Object.values(items||{}).includes(archive)))route.archive=archive;
+  return route;
 }
-export function routeHash({scene,cityId}){
-  return scene==='home'?'':`#${scene}${scene==='map'&&cityIds.includes(cityId)?'/'+cityId:''}`;
+export function routeHash({scene,cityId,archive,detail}){
+  if(scene==='home')return '';
+  const parent=scene==='map'&&cityIds.includes(cityId)?cityId:scene==='community'?detail:null;
+  return '#'+[scene,parent,archive].filter(Boolean).join('/');
 }
 export function nextEntry(previous,destination,cityId,{replace=false}={}){
   const from={scene:previous.scene,cityId:previous.cityId};

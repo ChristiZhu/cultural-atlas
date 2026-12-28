@@ -40,7 +40,8 @@ globalThis.cancelAnimationFrame = () => {};
 const settle = async () => { for (let i = 0; i < 150; i++) await Promise.resolve(); };
 
 for (const entry of newArchiveEntries) {
-  assert(cities[entry.city].icons.some(icon => icon.sourceName === entry.item), `${entry.id} has a real map marker`);
+  assert(cities[entry.city].icons?.some(icon => icon.sourceName === entry.item) ??
+    fs.readFileSync('dist/'+cities[entry.city].mapAsset,'utf8').includes('data-item="'+entry.item+'"'), `${entry.id} has a real map marker`);
   assert.equal(archivesByCity[entry.city][entry.item], entry.id);
 }
 assert.equal(new Set(Object.values(archivesByCity).flatMap(Object.values)).size, archiveIds.length);

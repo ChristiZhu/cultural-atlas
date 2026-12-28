@@ -32,7 +32,7 @@ const textSources=new WeakMap(),attributeSources=new WeakMap();
 let artworkPromise,artworkData;
 const localizedImages=new Map(),archiveTranslations=new Map();
 const keyFor=url=>{try{return new URL(url,document.baseURI).pathname.slice(sourceRoot.pathname.length);}catch{return '';}};
-async function artwork(){if(!artworkPromise)artworkPromise=fetch(new URL('../locales/artwork-zh.json',import.meta.url)).then(r=>{if(!r.ok)throw new Error('Translation artwork unavailable');return r.json();}).then(data=>artworkData=data).catch(e=>{artworkPromise=null;throw e;});return artworkPromise;}
+async function artwork(){if(!artworkPromise)artworkPromise=fetch(new URL('../locales/artwork-zh.json?v=atlas-30',import.meta.url)).then(r=>{if(!r.ok)throw new Error('Translation artwork unavailable');return r.json();}).then(data=>artworkData=data).catch(e=>{artworkPromise=null;throw e;});return artworkPromise;}
 export function applyArtwork(svg,url){
   const key=keyFor(url||svg.dataset.localeSource);svg.dataset.localeSource=url||svg.dataset.localeSource;
   if(!svg.dataset.localePrepared && Array.isArray(artworkData?.[key])){
@@ -56,10 +56,13 @@ export function applyArtwork(svg,url){
   return svg;
 }
 export async function artworkURL(url,lang=language){
+  // A revised plate and its indexed Chinese outlines must use the same release.
+  const version=keyFor(url).startsWith('assets/archive/siu-mai-')?new URL(import.meta.url).search:'';
+  if(version)url+=version;
   if(lang!=='zh')return url;
   let entries=(await artwork())[keyFor(url)];if(!entries)return url;
   if(typeof entries==='string'){
-    const resource=entries;
+    const resource=entries+version;
     if(!archiveTranslations.has(resource))archiveTranslations.set(resource,fetch(new URL('../locales/'+resource,import.meta.url)).then(r=>{if(!r.ok)throw new Error('Archive translation unavailable');return r.json();}).catch(e=>{archiveTranslations.delete(resource);throw e;}));
     entries=await archiveTranslations.get(resource);
   }
@@ -97,7 +100,7 @@ export function translateDOM(root=document.body){
 }
 async function translateImages(root=document){
   await Promise.all([...root.querySelectorAll('img[src]')].map(async image=>{
-    if(!image.dataset.localeImage && !image.getAttribute('src').startsWith('./assets/'))return;
+    if(image.closest('#archive')||(!image.dataset.localeImage && !image.getAttribute('src').startsWith('./assets/')))return;
     const original=image.dataset.localeImage||image.getAttribute('src');
     if(!artworkData?.[keyFor(original)])return;
     image.dataset.localeImage=original;const requested=language;const src=await artworkURL(original,requested);
@@ -114,6 +117,7 @@ export async function setLanguage(next){
     if(ticket!==change)return;
     language=next;try{localStorage.setItem(LANGUAGE_KEY,next);}catch{}
     translateDOM();await translateImages();
+    if(ticket!==change)return;
     window.dispatchEvent(new CustomEvent('atlas:language',{detail:{language}}));
   }finally{if(ticket===change)document.querySelectorAll('[data-language]').forEach(b=>b.disabled=false);}
 }

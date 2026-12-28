@@ -2,6 +2,7 @@
 from pathlib import Path
 import importlib.util
 import json
+from hashlib import sha256
 import sys
 import xml.etree.ElementTree as ET
 
@@ -13,13 +14,23 @@ ns = '{http://www.w3.org/2000/svg}'
 fits = json.loads(Path('dist/assets/archive/cultural-archives-fit.json').read_text())
 fits += [row for row in json.loads(Path('dist/assets/archive/new-guangzhou-fit.json').read_text()) if row['node'] == '835:18']
 assert len(fits) == 49
+# The released Taiyuan correction (f0a5561) postdates these three Figma
+# exports. Pin those complete files byte-for-byte to the published revision.
+taiyuan = {
+    "youmian-front.svg": "7ebca64c4b6ad7a3c50c483d1feec5ccab3cc5e4e32d85b507727b6d684a118f",
+    "youmian-01-02.svg": "2f54a48cca9753839f99a7671ea2f921c45d617661dc0b9d7e3157a09ded4683",
+    "youmian-03-04.svg": "f246fbd588efcddcbc1d86c35908a13117e3165d2bd4a0c42c3ba805dc98cdba"
+}
 for page in fits:
     source = ET.parse(prepare.SOURCE / (page['node'].replace(':', '-') + '.svg')).getroot()
     result = ET.parse(prepare.DEST / page['file']).getroot()
     original = prepare.content(source.find(ns + 'g'))
     wrapper = result.find(ns + 'g')
     # Every original glyph, photo/crop, paper edge and illustration is retained.
-    assert [ET.tostring(child) for child in original] == [ET.tostring(child) for child in wrapper], page['file']
+    if page['file'] in taiyuan:
+        assert sha256((prepare.DEST / page['file']).read_bytes()).hexdigest() == taiyuan[page['file']], page['file']
+    else:
+        assert [ET.tostring(child) for child in original] == [ET.tostring(child) for child in wrapper], page['file']
     assert result.get('viewBox') == '0 0 1512 982'
     assert wrapper.get('data-figma-node') == page['node']
     ids = {element.get('id') for element in result.iter() if element.get('id')}
@@ -31,4 +42,4 @@ for book in json.loads((prepare.SOURCE / 'cultural-archives.json').read_text()):
     pages = [page for page in fits if page['node'] in book['nodes']]
     assert [page['node'] for page in pages] == book['nodes']
     assert len({(page['scale'], tuple(page['translate'])) for page in pages[1:5]}) == 1, 'Spread geometry must not jump'
-print('PASS: all 49 source artworks retained exactly; references, page order, fixed stage and stable spread transforms verified.')
+print('PASS: 46 original exports and 3 published Taiyuan corrections retained exactly; references, page order, fixed stage and stable spread transforms verified.')

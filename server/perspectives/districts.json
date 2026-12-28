@@ -1,0 +1,70 @@
+{
+  "guangzhou": [
+    {"source":"Vector_23","zh":"荔湾区","en":"Liwan District","x":0.2439,"y":0.57834},
+    {"source":"Vector_24","zh":"越秀区","en":"Yuexiu District","x":0.29348,"y":0.56329},
+    {"source":"Vector_25","zh":"海珠区","en":"Haizhu District","x":0.32196,"y":0.60218},
+    {"source":"Vector_26","zh":"天河区","en":"Tianhe District","x":0.37768,"y":0.53651},
+    {"source":"Vector_27","zh":"白云区","en":"Baiyun District","x":0.30466,"y":0.4579},
+    {"source":"Vector_28","zh":"黄埔区","en":"Huangpu District","x":0.49422,"y":0.51524},
+    {"source":"Vector_29","zh":"番禺区","en":"Panyu District","x":0.39719,"y":0.68767},
+    {"source":"Vector_30","zh":"花都区","en":"Huadu District","x":0.21141,"y":0.35284},
+    {"source":"Vector_31","zh":"南沙区","en":"Nansha District","x":0.52848,"y":0.86111},
+    {"source":"Vector_32","zh":"从化区","en":"Conghua District","x":0.64664,"y":0.19919},
+    {"source":"Vector_33","zh":"增城区","en":"Zengcheng District","x":0.78207,"y":0.40948}
+  ],
+  "beijing": [
+    {"source":"beijing-Vector_33","zh":"东城区","en":"Dongcheng District","x":0.45941,"y":0.73582},
+    {"source":"beijing-Vector_34","zh":"西城区","en":"Xicheng District","x":0.44807,"y":0.73354},
+    {"source":"beijing-Vector_35","zh":"朝阳区","en":"Chaoyang District","x":0.55614,"y":0.68107},
+    {"source":"beijing-Vector_36","zh":"丰台区","en":"Fengtai District","x":0.40064,"y":0.75699},
+    {"source":"beijing-Vector_37","zh":"石景山区","en":"Shijingshan District","x":0.36092,"y":0.69653},
+    {"source":"beijing-Vector_38","zh":"海淀区","en":"Haidian District","x":0.38188,"y":0.63239},
+    {"source":"beijing-Vector_39","zh":"门头沟区","en":"Mentougou District","x":0.17979,"y":0.647},
+    {"source":"beijing-Vector_40","zh":"房山区","en":"Fangshan District","x":0.19913,"y":0.83104},
+    {"source":"beijing-Vector_41","zh":"通州区","en":"Tongzhou District","x":0.62986,"y":0.77145},
+    {"source":"beijing-Vector_42","zh":"顺义区","en":"Shunyi District","x":0.62309,"y":0.55688},
+    {"source":"beijing-Vector_43","zh":"昌平区","en":"Changping District","x":0.4544,"y":0.52298},
+    {"source":"beijing-Vector_44","zh":"大兴区","en":"Daxing District","x":0.50109,"y":0.89177},
+    {"source":"beijing-Vector_45","zh":"怀柔区","en":"Huairou District","x":0.55618,"y":0.22987},
+    {"source":"beijing-Vector_46","zh":"平谷区","en":"Pinggu District","x":0.8346,"y":0.52963},
+    {"source":"beijing-Vector_47","zh":"密云区","en":"Miyun District","x":0.79705,"y":0.34004},
+    {"source":"beijing-Vector_48","zh":"延庆区","en":"Yanqing District","x":0.30981,"y":0.32884}
+  ],
+  "shanghai": [
+    {"source":"shanghai-Vector_33","zh":"黄浦区","en":"Huangpu District","x":0.45063,"y":0.54855},
+    {"source":"shanghai-Vector_34","zh":"徐汇区","en":"Xuhui District","x":0.41496,"y":0.59496},
+    {"source":"shanghai-Vector_35","zh":"长宁区","en":"Changning District","x":0.36874,"y":0.5576},
+    {"source":"shanghai-Vector_36","zh":"静安区","en":"Jing'an District","x":0.42724,"y":0.50073},
+    {"source":"shanghai-Vector_37","zh":"普陀区","en":"Putuo District","x":0.41871,"y":0.51476},
+    {"source":"shanghai-Vector_38","zh":"虹口区","en":"Hongkou District","x":0.4546,"y":0.49907},
+    {"source":"shanghai-Vector_39","zh":"杨浦区","en":"Yangpu District","x":0.48238,"y":0.48102},
+    {"source":"shanghai-Vector_40","zh":"闵行区","en":"Minhang District","x":0.40822,"y":0.66614},
+    {"source":"shanghai-Vector_41","zh":"宝山区","en":"Baoshan District","x":0.39983,"y":0.40436},
+    {"source":"shanghai-Vector_42","zh":"嘉定区","en":"Jiading District","x":0.27836,"y":0.42664},
+    {"source":"shanghai-Vector_43","zh":"浦东新区","en":"Pudong New Area","x":0.63166,"y":0.60562},
+    {"source":"shanghai-Vector_44","zh":"金山区","en":"Jinshan District","x":0.27126,"y":0.88495},
+    {"source":"shanghai-Vector_45","zh":"松江区","en":"Songjiang District","x":0.24573,"y":0.69383},
+    {"source":"shanghai-Vector_46","zh":"青浦区","en":"Qingpu District","x":0.16796,"y":0.63248},
+    {"source":"shanghai-Vector_47","zh":"奉贤区","en":"Fengxian District","x":0.51473,"y":0.82453},
+    {"source":"shanghai-Vector_48","zh":"崇明区","en":"Chongming District","x":0.59411,"y":0.25772}
+  ],
+  "dehong": [
+    {"source":"dehong-Vector_11","zh":"瑞丽市","en":"Ruili City","x":0.24151,"y":0.89094},
+    {"source":"dehong-Vector_12","zh":"芒市","en":"Mangshi","x":0.70545,"y":0.64595},
+    {"source":"dehong-Vector_13","zh":"梁河县","en":"Lianghe County","x":0.67555,"y":0.40268},
+    {"source":"dehong-Vector_14","zh":"盈江县","en":"Yingjiang County","x":0.31012,"y":0.2548},
+    {"source":"dehong-Vector_15","zh":"陇川县","en":"Longchuan County","x":0.37067,"y":0.62685}
+  ],
+  "taiyuan": [
+    {"source":"taiyuan-Vector_21","zh":"小店区","en":"Xiaodian District","x":0.65582,"y":0.73827},
+    {"source":"taiyuan-Vector_22","zh":"迎泽区","en":"Yingze District","x":0.67485,"y":0.60245},
+    {"source":"taiyuan-Vector_23","zh":"杏花岭区","en":"Xinghualing District","x":0.69589,"y":0.52122},
+    {"source":"taiyuan-Vector_24","zh":"尖草坪区","en":"Jiancaoping District","x":0.60066,"y":0.46048},
+    {"source":"taiyuan-Vector_25","zh":"万柏林区","en":"Wanbailin District","x":0.55057,"y":0.56119},
+    {"source":"taiyuan-Vector_26","zh":"晋源区","en":"Jinyuan District","x":0.56208,"y":0.67578},
+    {"source":"taiyuan-Vector_27","zh":"清徐县","en":"Qingxu County","x":0.51111,"y":0.84933},
+    {"source":"taiyuan-Vector_28","zh":"阳曲县","en":"Yangqu County","x":0.71014,"y":0.2511},
+    {"source":"taiyuan-Vector_29","zh":"娄烦县","en":"Loufan County","x":0.16339,"y":0.39732},
+    {"source":"taiyuan-Vector_30","zh":"古交市","en":"Gujiao City","x":0.31846,"y":0.54457}
+  ]
+}

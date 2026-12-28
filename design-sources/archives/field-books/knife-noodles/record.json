@@ -1,0 +1,132 @@
+{
+  "id": "knife-noodles",
+  "city": "taiyuan",
+  "item": "Knife-cut Noodles",
+  "category": "food",
+  "element": "TY-F-002",
+  "row": 9,
+  "name": [
+    "Taiyuan Knife-cut Noodles",
+    "太原刀削面"
+  ],
+  "palette": [
+    "#80502E",
+    "#E7C890",
+    "#6F8474"
+  ],
+  "mode": [
+    "curved",
+    "asymmetric",
+    "weak"
+  ],
+  "patterns": [
+    "diagonal",
+    "half-drop",
+    "grid"
+  ],
+  "layout": 0,
+  "crop": [
+    0.48,
+    0.32,
+    0.44
+  ],
+  "short": [
+    "Knife-cut Noodles",
+    "太原刀削面"
+  ],
+  "place": [
+    "Taiyuan · A Shanxi noodle technique",
+    "太原 · 山西面食"
+  ],
+  "hook": [
+    "One stroke, one leaf",
+    "一刀一片柳叶"
+  ],
+  "caption": [
+    "A Datong cook demonstrates the Shanxi technique.",
+    "大同厨师演示山西削面手法。"
+  ],
+  "caption2": [
+    "The dough rests lengthwise along the arm.",
+    "面团顺着手臂的方向托起。"
+  ],
+  "story": [
+    "In Taiyuan a bowl of daoxiaomian belongs to the everyday table. Its name describes a movement. Instead of rolling the dough into a sheet, a cook shaves off each noodle directly over a pot.",
+    "在太原，刀削面是日常餐桌上的一碗面。名字来自手上的动作。面团无须先擀成薄片，师傅直接在锅上方一刀一刀削出面叶。"
+  ],
+  "context": [
+    "The practice travels across Shanxi. The cook shown here was photographed in Datong. Taiyuan accounts of the dish draw attention to the same contrast between a chewy centre and fine, slippery edges.",
+    "这种手艺在山西多地可见。图中的厨师摄于大同。太原的饮食记录也特别提到同一片面上，厚实筋道的中段与薄滑边缘形成的反差。"
+  ],
+  "status": [
+    "The city label follows the Taiyuan map. The photograph documents a regional method and carries its own location credit.",
+    "城市归属沿用太原地图。照片以实际拍摄地点署名，展示山西不同地方共有的削面手法。"
+  ],
+  "study": [
+    "A curved blade in motion",
+    "弧形削刀的轨迹"
+  ],
+  "material": [
+    "One hand steadies a firm loaf of wheat dough. The other guides a curved blade along the surface. The cut starts shallow, deepens and lifts out, sending a short strip into the water.",
+    "一手托住揉得紧实的小麦面团，另一手让弧形削刀贴着面团向前。刀口由浅入深，再向外提起，一片短面便落入水中。"
+  ],
+  "observation": [
+    "A straight slice would leave parallel sides. Here the middle is thicker and the edges taper away. In profile the ridge bends as the soft strip drops.",
+    "平切的面条两侧平行，削出的面叶却是中间厚、两边薄。侧面看去，柔软的面片在落下时沿着厚脊弯曲。"
+  ],
+  "extraction": [
+    "Follow a single falling strip from the blade to its free tip. The central ridge and two thin margins explain the familiar comparison with a willow leaf.",
+    "从刀口追到面片自由落下的一端。中间的一道脊与两侧薄边，说明了人们为何常把它比作柳叶。"
+  ],
+  "modules": [
+    "Cut / Ridge / Curl",
+    "切口 / 厚脊 / 卷尾"
+  ],
+  "colourNames": [
+    "Dough shade / Wheat / Steel",
+    "面影 / 麦色 / 刀灰"
+  ],
+  "construction": [
+    "Draw the path as a reverse curve. Widen its middle and bring each end to a point. One fine line travels along the thick part, stopping short of each tip.",
+    "先画一条反曲线，中段加宽，两端收尖。顺厚脊留一道细线，快到尖部时停笔。"
+  ],
+  "level": [
+    "High abstraction. A single bent leaf records the changing depth of the cut. The second curl marks the instant it turns over.",
+    "高度抽象。一片弯叶记录刀口深浅，末端的回卷定格翻转的一瞬。"
+  ],
+  "rhythm": [
+    "Let the tip hang above the next row and shift that row sideways. The diagonal carries the motion of the cook’s wrist.",
+    "尖端垂向下一行，再让下一行侧移。斜向节奏延续了手腕的动作。"
+  ],
+  "sources": [
+    [
+      "Shanxi Tourism · Taiyuan noodles",
+      "山西文旅网 · 太原刀削面",
+      "https://www.sxwlw.com/home/index/newsdet/id/17.html"
+    ],
+    [
+      "Taiyuan TV · Shaving noodles",
+      "太原广电 · 刀削面",
+      "https://www.sxtygdy.com/60/60tytx/60tytxml/ty/zj/zj77Q/1798361.shtml"
+    ],
+    [
+      "Datong Foreign Affairs · Method",
+      "大同外事办 · 削面手法",
+      "https://www.dt.gov.cn/english/xhtml/other/num_1/files/basic-html/page16.html"
+    ]
+  ],
+  "photos": [
+    [
+      "齐健",
+      "齐健",
+      "Datong Daoxiaomian.jpg",
+      "https://commons.wikimedia.org/wiki/File:Datong_Daoxiaomian.jpg",
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ]
+  ],
+  "inset": [
+    "A thick centre tapers",
+    "中厚边薄的截面"
+  ]
+}

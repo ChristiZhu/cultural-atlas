@@ -49,3 +49,26 @@ html:lang(zh) #share-pattern{font-family:'Atlas Hand SC',sans-serif}
 
 #save-pattern{left:calc(50% - 174 * var(--unit));right:auto}
 #share-pattern{left:calc(50% + 12 * var(--unit));right:auto}
+
+/* Keep the original button artwork usable when the landscape canvas scales down. */
+@media(max-width:700px) and (orientation:portrait){
+ .pattern-scene .workflow-button:not([data-flow=back]){width:108px;height:44px}
+ .pattern-scene .workflow-button[data-flow=redo]{right:146px}
+ #save-pattern{left:calc(50% - 115px)}
+ #share-pattern{left:calc(50% + 7px);border-radius:13px;font-size:18px}
+ #choose-icons .selection-hint{font-size:16px;right:18px}
+}
+@media(max-width:700px) and (orientation:portrait) and (min-height:580px){
+ /* Reuse the landscape composition above the colour controls on phones. */
+ #pattern-preview .preview-composition{transform:translate(18px,-13dvh)}
+ #pattern-preview .color-controls{
+   top:calc(37dvh + 310 * var(--unit) + 20px);
+   width:min(90%,480px);left:50%;transform:translateX(-50%);
+   display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;align-items:center;
+ }
+ #pattern-preview .color-controls h2,.palette-label{font-size:16px;margin:0}
+ #pattern-preview .color-mode-options{grid-row:2 / 4;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ #pattern-preview .color-button{min-height:38px;border:1px solid #206eb8;border-radius:6px;font-size:14px;padding:4px 2px}
+ #pattern-preview .palette-swatches{margin:0;gap:4px}
+ #pattern-preview .palette-swatch{max-width:30px}
+}

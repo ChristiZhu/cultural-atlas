@@ -1,0 +1,135 @@
+{
+  "id": "temple-of-heaven",
+  "city": "beijing",
+  "item": "Temple of Heaven",
+  "category": "architecture",
+  "element": "BJ-A-002",
+  "row": 3,
+  "name": [
+    "Temple of Heaven",
+    "天坛"
+  ],
+  "palette": [
+    "#244D78",
+    "#7D9DA7",
+    "#AA422C"
+  ],
+  "mode": [
+    "vertical",
+    "vertical",
+    "strong"
+  ],
+  "patterns": [
+    "grid",
+    "half-drop",
+    "diamond"
+  ],
+  "layout": 1,
+  "crop": [
+    0.5,
+    0.38,
+    0.55
+  ],
+  "short": [
+    "Temple of Heaven",
+    "天坛"
+  ],
+  "place": [
+    "Hall of Prayer for Good Harvests · Beijing",
+    "北京 · 祈年殿"
+  ],
+  "hook": [
+    "The year inside a circle",
+    "圆殿中的一年"
+  ],
+  "caption": [
+    "Glazed eaves above the marble terrace",
+    "白石台基上的琉璃檐"
+  ],
+  "caption2": [
+    "A view along the stair to the southern entrance.",
+    "沿石阶望向南面殿门。"
+  ],
+  "story": [
+    "During the Ming and Qing dynasties, emperors came to this complex to perform rites connected with heaven and the harvest. At the Hall of Prayer, the calendar enters the building itself.",
+    "明清两代，皇帝在天坛举行祭天、祈谷等仪式。到了祈年殿，历法仿佛也走进了建筑之中。"
+  ],
+  "context": [
+    "Four central columns stand for the seasons. Twelve more recall the months, and twelve outside them mark the traditional divisions of a day. Walk round the hall and you pass through several measures of time.",
+    "殿内四根龙井柱象征四季，中间十二根金柱对应月份，外围十二根檐柱对应时辰。绕殿行走，仿佛在几种时间尺度之间穿行。"
+  ],
+  "status": [
+    "UNESCO inscribed the Temple of Heaven in 1998. The hall stands within a much larger ritual landscape south of the Forbidden City.",
+    "天坛于1998年列入世界遗产名录。祈年殿是这处位于故宫以南的祭祀建筑群的一部分。"
+  ],
+  "study": [
+    "Three roofs, one centre",
+    "三重檐，共一心"
+  ],
+  "material": [
+    "Twenty-eight timber columns carry the hall’s roof structure. Three rings of blue glazed tile widen on the way down. Three white terraces below give those dark arcs a bright edge.",
+    "二十八根木柱支承屋顶。蓝色琉璃瓦铺成三层向下渐宽的圆檐。下方三层白石台基衬出檐底的暗弧。"
+  ],
+  "observation": [
+    "From the stair, the roof edge curves down across the front. The gold finial sits directly over the door. Those two points locate the axis even in a crowded photograph.",
+    "从台阶上看，檐口在正面下弯，金色宝顶恰好落在殿门正上方。即便人群遮住台阶，这两点仍能定出中轴。"
+  ],
+  "extraction": [
+    "Crop from the finial to the red colonnade. Keep the curvature of each eave. Straight triangles would suggest a different roof construction.",
+    "从宝顶截到红柱，保留每层檐口的弧度。改成笔直的三角形，就会让人联想到另一种屋顶。"
+  ],
+  "modules": [
+    "Crown / Eaves / Columns",
+    "宝顶 / 屋檐 / 柱列"
+  ],
+  "colourNames": [
+    "Glazed blue / Sky / Lacquer",
+    "琉璃蓝 / 天青 / 朱漆"
+  ],
+  "construction": [
+    "Centre the crown above three bowed bands. Widen each lower band on both sides and cut narrow intervals through the base for the columns.",
+    "宝顶居中，下接三条弧带。各层向左右等量放宽，在底部切出细缝表示柱间。"
+  ],
+  "level": [
+    "Medium abstraction. The roof count stays exact. The shortened row of posts gives the cadence of the facade.",
+    "中度抽象。保留三重檐，缩减正面柱列数量，以间隔表现节奏。"
+  ],
+  "rhythm": [
+    "Keep the finials upright. Set the bottom edge of every hall at the same height to draw a row of terraces.",
+    "宝顶始终向上。同一行的殿身底边保持水平，连成一排台基。"
+  ],
+  "sources": [
+    [
+      "Beijing Parks · Hall of Prayer",
+      "北京市公园管理中心 · 祈年殿",
+      "https://gygl.beijing.gov.cn/whgy/whgy_wsgc/201912/t20191206_885769.html"
+    ],
+    [
+      "UNESCO · Temple of Heaven",
+      "联合国教科文组织 · 天坛",
+      "https://whc.unesco.org/en/list/881"
+    ]
+  ],
+  "photos": [
+    [
+      "Windmemories",
+      "Windmemories",
+      "2017-05-02 Hall of Prayer for Good Harvests 02.jpg",
+      "https://commons.wikimedia.org/wiki/File:2017-05-02_Hall_of_Prayer_for_Good_Harvests_02.jpg",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "Windmemories",
+      "Windmemories",
+      "2017-05-02 Hall of Prayer for Good Harvests 01.jpg",
+      "https://commons.wikimedia.org/wiki/File:2017-05-02_Hall_of_Prayer_for_Good_Harvests_01.jpg",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "inset": [
+    "4 + 12 + 12 posts",
+    "四、十二、十二根柱"
+  ]
+}

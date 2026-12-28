@@ -15,6 +15,21 @@ export function createCityMap(scene, { navigate }) {
   let city = cities.guangzhou, mountedCity, camera, viewportIndicator, suppressCard = false;
   const savedViews = new Map();
   const assets = new Map();
+  function rememberView(){
+    if(!mountedCity||!camera)return;
+    const view={collapsed:state.collapsed,category:state.category,camera:camera.getState()};
+    savedViews.set(mountedCity,view);
+    try{sessionStorage.setItem('atlas-map-'+mountedCity,JSON.stringify(view));}catch{}
+  }
+  function storedView(id){
+    try{
+      const view=JSON.parse(sessionStorage.getItem('atlas-map-'+id));
+      if(!view||![null,'architecture','food','craft'].includes(view.category)||typeof view.collapsed!=='boolean')return;
+      const {zoom,x,y}=view.camera;
+      if([zoom,x,y].every(Number.isFinite)&&zoom>=.65&&zoom<=4)return {...view,camera:{zoom,x,y}};
+    }catch{}
+  }
+  globalThis.addEventListener?.('pagehide',rememberView);
   let geography = city.geography;
   createOcean(scene.querySelector('.map-ocean'));
   const markers = new Map();
@@ -139,11 +154,9 @@ export function createCityMap(scene, { navigate }) {
       ]).catch(error => { assets.delete(cityId); throw error; }));
       // Load before changing any visible state; a failed request leaves the old city intact.
       const templates = await assets.get(cityId);
-      if (mountedCity) savedViews.set(mountedCity, {
-        collapsed: state.collapsed, category: state.category, camera: camera.getState(),
-      });
+      rememberView();
       nameCard.reset(); markers.clear(); suppressCard = false; delete scene.dataset.suppressCard;
-      const saved = savedViews.get(cityId);
+      const saved = savedViews.get(cityId)??storedView(cityId);
       state = { collapsed: saved?.collapsed ?? false, category: saved?.category ?? null, selected: null };
       city = next; geography = city.geography;
       const [svg, overviewSvg] = templates.map(template => template.cloneNode(true));
@@ -214,7 +227,7 @@ export function createCityMap(scene, { navigate }) {
       }
       await document.fonts.load('25px "Ugly Dave"');
       if (camera) camera.setContent({ svg, world, bounds: geography }, saved?.camera);
-      else camera = createMapCamera({ surface: scene.querySelector('.map-viewport'), svg, world, bounds: geography,
+      else camera = createMapCamera({ initial:saved?.camera, surface: scene.querySelector('.map-viewport'), svg, world, bounds: geography,
         getInset: scale => state.collapsed ? 0 : 289 * scale,
         onChange: updateCamera, onSelect: activateItem, onDismiss: closeCallout });
       mountedCity = cityId;

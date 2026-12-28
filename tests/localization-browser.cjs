@@ -7,20 +7,39 @@ const {chromium}=require('playwright');
  const page=await browser.newPage({viewport:{width:1512,height:982},reducedMotion:'reduce',acceptDownloads:true});
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const base=process.env.ATLAS_PREVIEW_URL||'http://127.0.0.1:4173/cultural-atlas/';
- const shot=async name=>{await page.waitForTimeout(120);await page.screenshot({path:`work/localization/${name}.png`});};
+ const shot=async name=>{await page.waitForTimeout(120);await page.screenshot({path:(process.env.ATLAS_SHOTS||'work/localization')+'/'+name+'.png'});};
  const scene=async id=>page.waitForSelector(`#${id}.scene--active`);
  const board=async()=>{await page.locator('.scene--active [data-nav=corkboard]').click();await scene('corkboard');};
  const map=async city=>{await page.locator(`#corkboard [data-card="${city==='taiyuan'?'shanxi':city}"]`).click();await scene('guangzhou');await page.waitForFunction(city=>document.querySelector('#guangzhou').dataset.city===city,city);};
  const lang=async code=>{await page.locator(`.scene--active [data-language=${code}]`).click();await page.waitForFunction(code=>document.documentElement.lang===(code==='zh'?'zh-CN':'en'),code);};
  await page.goto(base);await page.waitForSelector('#home.scene--active');assert.equal(await page.locator('html').getAttribute('lang'),'en');
  assert.equal(await page.locator('.entrance-instruction').textContent(),'Click the window to enter');
- await page.locator('#enter-window').click();await scene('corkboard');await map('guangzhou'); // cache original map before switching
+ await page.locator('#enter-window').click();
+ await page.waitForSelector('#world.scene--active');
+ await page.selectOption('#world-country','CHN');await page.locator('.world-explore').click();await scene('corkboard');await map('guangzhou'); // cache original map before switching
  await page.locator('[data-filter=craft]').click();await page.locator('#collapse-info').click();await board();await lang('zh');await shot('board-zh');
- await page.locator('.board-tab--about').click();assert.equal(await page.locator('.about-notice').textContent(),'即将开放');await map('guangzhou');
+ await page.locator('.board-tab--about').click();await scene('about');await page.locator('#about [data-nav=corkboard]').click();await scene('corkboard');await map('guangzhou');
  assert.equal(await page.locator('#guangzhou').getAttribute('data-category'),'craft');assert.equal(await page.locator('#guangzhou').getAttribute('data-collapsed'),'true');assert.equal(await page.locator('.map-filter-title').textContent(),'工艺');
  assert(await page.locator('.panel-art [data-locale-chinese]').count()>0);await page.locator('#expand-info').click();await page.locator('[data-filter=craft]').click();await shot('map-zh');
- const books={guangzhou:['Canton Tower','Guangcai Porcelain','Shrimp Dumpling','Five Rams Sculpture'],beijing:['Ludagun','Swallow Kite'],shanghai:['Eight Treasure Duck','Jinshan Folk Painting'],taiyuan:['Youmian Kaolaolao','Paper Cutting'],dehong:['Bamboo Rice','Jingpo Brocade']};
- let count=0;
+ const {archivesByCity}=await import('../dist/scripts/archive-entries.js');
+ const books=Object.fromEntries(Object.entries(archivesByCity).map(([city,entries])=>[city,Object.keys(entries)]));
+ assert.equal(Object.values(books).flat().length,30);
+ let count=0,foodStage;
+ for(const viewport of [{width:1280,height:720},{width:390,height:844}]){
+   await page.setViewportSize(viewport);
+   for(const [city,id] of [['guangzhou','shrimp'],['beijing','lvdagun'],['guangzhou','siu-mai']]){
+     await page.goto(base+'#map/'+city+'/'+id);
+     await page.waitForSelector('#archive[open][data-archive="'+id+'"]:not([aria-busy])');
+     await page.locator('[data-page=cover]').click();
+     await page.waitForSelector('#archive[data-book-state=SPREAD_01_02]:not([aria-busy])');
+     const stage=await page.locator('.archive-stage').boundingBox();
+     if(id==='shrimp')foodStage=stage;
+     else assert.deepEqual(stage,foodStage,'The three food books must share a stage');
+     await shot('food-'+id+'-'+viewport.width);
+     await page.keyboard.press('Escape');await page.waitForURL('**/#map/'+city);
+   }
+ }
+ await page.setViewportSize({width:1512,height:982});
  for(const [city,items]of Object.entries(books)){
   if(city!=='guangzhou'){await board();await map(city);}
   for(const item of items){
@@ -40,9 +59,9 @@ const {chromium}=require('playwright');
  await page.locator('[data-color-mode=vivid]').click();assert.equal(await page.locator('#pattern-preview .generated-pattern').getAttribute('data-seed'),seed);
  await page.locator('#pattern-preview [data-flow=next]').click();await scene('pattern-save');
  const downloaded=page.waitForEvent('download');await page.locator('#save-pattern').click();const download=await downloaded;assert.equal(await download.failure(),null);await page.waitForFunction(()=>!document.querySelector('#save-success-layer').hidden);await shot('saved-zh');
- assert((await page.locator('#save-success-layer').textContent()).includes('#CulturalAtlasPatterns'));assert((await page.locator('#save-success-layer').textContent()).includes('保存成功'));
- await page.keyboard.press('Escape');await board();await lang('en');await shot('board-en-restored');assert.equal(await page.locator('.board-tab--create').innerText(),'Create Pattern\n→');
- await lang('zh');await page.reload();await scene('home');assert.equal(await page.locator('html').getAttribute('lang'),'zh-CN');assert.equal(await page.locator('.entrance-instruction').textContent(),'点击窗户，开启文化之旅');await shot('home-zh');
- assert.deepEqual(errors,[]);console.log(`PASS: language persistence, cached EN→ZH→EN art, About, map filter/collapse, ${count} archive books/all 72 faces, fixed book stage, library, generation, recoloring and PNG save under project path.`);
+ assert.equal(await page.locator('#share-saved-pattern').textContent(),'分享你的纹样');assert((await page.locator('#save-success-layer').textContent()).includes('保存成功'));
+ await page.keyboard.press('Escape');await board();await lang('en');await shot('board-en-restored');assert.equal(await page.locator('.board-tab--create span').first().innerText(),'Create Pattern');
+ await lang('zh');await page.reload();await scene('corkboard');await page.locator('#corkboard .board-tab--back').click();await scene('world');await page.locator('#world [data-back]').click();await scene('home');assert.equal(await page.locator('html').getAttribute('lang'),'zh-CN');assert.equal(await page.locator('.entrance-instruction').textContent(),'点击窗户，开启文化之旅');await shot('home-zh');
+ assert.deepEqual(errors,[]);console.log(`PASS: language persistence, cached EN→ZH→EN art, About, map filter/collapse, ${count} archive books/all 180 faces, fixed book stage, library, generation, recoloring and PNG save under project path.`);
  await browser.close();
 })().catch(e=>{console.error(e);process.exit(1);});

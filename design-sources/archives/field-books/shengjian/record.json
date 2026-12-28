@@ -1,0 +1,135 @@
+{
+  "id": "shengjian",
+  "city": "shanghai",
+  "item": "Shengjian Bao",
+  "category": "food",
+  "element": "SH-F-001",
+  "row": 8,
+  "name": [
+    "Pan-Fried Pork Buns",
+    "生煎包"
+  ],
+  "palette": [
+    "#97512A",
+    "#E9BB6B",
+    "#4D643C"
+  ],
+  "mode": [
+    "horizontal",
+    "vertical",
+    "weak"
+  ],
+  "patterns": [
+    "half-drop",
+    "grid",
+    "diagonal"
+  ],
+  "layout": 1,
+  "crop": [
+    0.56,
+    0.5,
+    0.56
+  ],
+  "short": [
+    "Shengjian Bao",
+    "上海生煎包"
+  ],
+  "place": [
+    "Shanghai · Pan-fried pork buns",
+    "上海 · 生煎馒头"
+  ],
+  "hook": [
+    "Where the dough meets iron",
+    "面皮碰到铁锅的地方"
+  ],
+  "caption": [
+    "A pair of buns, pleats uppermost",
+    "两只收口朝上的生煎"
+  ],
+  "caption2": [
+    "Closely packed buns show their browned patches.",
+    "紧密排放的生煎露出焦黄的色斑。"
+  ],
+  "story": [
+    "In Shanghai a filled bun can be called a mantou. Teahouses and neighbourhood hot-water shops sold shengjian as a snack. By the 1930s, shops specialising in the buns had begun to appear.",
+    "上海人也把带馅的面点叫作馒头。早年茶楼、老虎灶兼卖生煎。到二十世纪三十年代，街上开始有了专营生煎馒头的店铺。"
+  ],
+  "context": [
+    "Watch a vendor lift the lid. Steam still clings to the domed tops while the bases have already begun to set. The first bite crosses from a soft wrapper into a crisp bottom.",
+    "摊主一揭锅盖，圆鼓鼓的上半部还挂着水汽，底面却已经结壳。咬下第一口，先触到软面皮，随后就碰到脆底。"
+  ],
+  "status": [
+    "Shanghai records shengjian mantou making as a traditional skill. The city’s register identifies the practice under VIII-92.",
+    "上海市将生煎馒头制作技艺列入传统技艺类，项目编号为Ⅷ—92。"
+  ],
+  "study": [
+    "One pan, two textures",
+    "一锅两面"
+  ],
+  "material": [
+    "Pork filling is enclosed in dough and the buns are packed close together. A covered pan holds steam around the tops. As the moisture leaves, oil and hot iron brown the bases.",
+    "猪肉馅包入面皮，生坯紧挨着排进平底锅。加盖后水汽围住上半部，待水分渐收，热油和锅底把底面煎成金黄。"
+  ],
+  "observation": [
+    "Some cooks set the seam against the pan. In this example the pleats face up. The seam position can change, while the line of contact with the iron stays flat.",
+    "有的师傅把收口朝下放。图中这一对却把褶子留在上面。收口方向可以改变，贴锅的一面始终是平的。"
+  ],
+  "extraction": [
+    "Take a side view of one bun. Start with the flat crust and follow the wrapper upwards until it gathers. Leave a bright seam between the two textures.",
+    "从侧面取一只生煎。由平底沿面皮向上，直到褶子聚拢。两种质地之间留一道亮缝。"
+  ],
+  "modules": [
+    "Dome / Pinch / Crust",
+    "圆腹 / 收口 / 脆底"
+  ],
+  "colourNames": [
+    "Toasted base / Dough / Chives",
+    "焦底 / 面皮 / 葱绿"
+  ],
+  "construction": [
+    "Flatten the lower chord of a circle. Pinch three arcs into its crown and draw the browned foot as a separate shallow segment.",
+    "把圆的下弦压平，顶部捏入三道弧线。焦黄的锅贴面另画成一片浅弓形。"
+  ],
+  "level": [
+    "Medium abstraction. Keep the crown and the crisp foot. A narrow separation suggests the change in resistance under a bite.",
+    "中度抽象。保留收口和脆底，用一道窄缝提示咬下去时口感的变化。"
+  ],
+  "rhythm": [
+    "Offset the rows as if packing a pan. Each small crown sits below the gap between two broad bases.",
+    "像排锅一样错行放置。每个小收口都嵌在上面两只宽底的间隙里。"
+  ],
+  "sources": [
+    [
+      "Meet in Shanghai · Shengjian",
+      "上海市文旅推广网 · 生煎馒头",
+      "https://www.meet-in-shanghai.net/cn/intangible-cultural-heritage/raw-fried-steamed-bun-making-skills-004412/"
+    ],
+    [
+      "Shanghai Culture and Tourism",
+      "上海市文化和旅游局 · 传承人公示",
+      "https://whlyj.sh.gov.cn/jqxxgk/20241205/8126ae1a077c4649a6212d09a50fbb98.html"
+    ]
+  ],
+  "photos": [
+    [
+      "bryan...",
+      "bryan...",
+      "Food 上海生煎包, Pan-fried Shanghai Pork Bun, 樂天皇朝, PARADISE DYNASTY, 台北 (23590608472).jpg",
+      "https://commons.wikimedia.org/wiki/File:Food_%E4%B8%8A%E6%B5%B7%E7%94%9F%E7%85%8E%E5%8C%85%2C_Pan-fried_Shanghai_Pork_Bun%2C_%E6%A8%82%E5%A4%A9%E7%9A%87%E6%9C%9D%2C_PARADISE_DYNASTY%2C_%E5%8F%B0%E5%8C%97_%2823590608472%29.jpg",
+      "CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ],
+    [
+      "Fumikas Sagisavas",
+      "Fumikas Sagisavas",
+      "Mini fried pork buns.jpg",
+      "https://commons.wikimedia.org/wiki/File:Mini_fried_pork_buns.jpg",
+      "CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "inset": [
+    "Soft top, crisp foot",
+    "松软上部，焦脆底面"
+  ]
+}

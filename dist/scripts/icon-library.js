@@ -1,3 +1,4 @@
+import {archiveForIcon} from './archive-entries.js';
 import { cities, culturalIcons, libraryState, MAX_SELECTED_ICONS } from './library-state.js?v=20260929-taiyuan';
 
 export function createIconLibrary({navigate,onSave}) {
@@ -13,8 +14,19 @@ export function createIconLibrary({navigate,onSave}) {
     el.dataset.city=city.id;el.classList.add('city-button');el.setAttribute('aria-controls','city-collection');
     el.addEventListener('click',()=>libraryState.setCity(city.id));library.querySelector('.city-controls').append(el);
   }
-  const cellPosition=(index,isChooser)=>({x:(isChooser?144:150)+112.8*(index%11),y:(isChooser?259:368)+121.5*Math.floor(index/11)});
+  const cellPosition=(index,isChooser,expanded=false)=>({
+    x:(isChooser?144:150)+112.8*(index%11),
+    y:(isChooser?259:expanded?344:368)+(expanded?99:121.5)*Math.floor(index/11)
+  });
   for(const [index,icon] of culturalIcons.entries()) {
+    const route=archiveForIcon(icon);
+    if(route){
+      const link=button(icon.label,'--w:92;--h:92');
+      link.dataset.iconArchive=icon.id;link.classList.add('library-source');
+      link.title=icon.label;link.setAttribute('aria-haspopup','dialog');
+      link.addEventListener('click',()=>navigate(route,{source:link,cityId:icon.city}));
+      library.append(link);
+    }
     const {x,y}=cellPosition(index,true);
     const el=button(icon.label,`--x:${x};--y:${y};--w:92;--h:92`);
     el.dataset.icon=icon.id;el.classList.add('icon-button');
@@ -35,15 +47,31 @@ export function createIconLibrary({navigate,onSave}) {
   // Source vectors are centered once during asset preparation. Both views pack
   // filtered icons into these same, evenly spaced cells without resizing glyphs.
   function paintIcons(scene,state) {
+    const expanded=scene===library && state.availableIcons.length>33;
+    if(scene===library){
+      const grid=scene.querySelector('[id="cities-6"]');
+      if(grid)for(const [index,cell] of [...grid.children].entries()){
+        cell.style.display=expanded||index<33?'':'none';
+        cell.setAttribute('y',cellPosition(index,false,expanded).y);
+      }
+    }
     const available=new Map(state.availableIcons.map((icon,index)=>[icon.id,index]));
     scene.querySelectorAll('[data-library-icon], [data-icon-card]').forEach(el=>{
       const id=el.dataset.libraryIcon??el.dataset.iconCard;
       el.style.display=available.has(id)?'':'none';
       if(available.has(id)){
-        const {x,y}=cellPosition(available.get(id),scene===chooser);
+        const {x,y}=cellPosition(available.get(id),scene===chooser,expanded);
         el.setAttribute('transform',`translate(${x} ${y})`);
       }
       el.dataset.selected=String(state.selectedIcons.includes(id));
+    });
+    scene.querySelectorAll('[data-icon-archive]').forEach(link=>{
+      const index=available.get(link.dataset.iconArchive);
+      link.hidden=index===undefined;
+      if(!link.hidden){
+        const {x,y}=cellPosition(index,false,expanded);
+        link.style.setProperty('--x',x);link.style.setProperty('--y',y);
+      }
     });
     scene.querySelectorAll('[data-icon]').forEach(el=>{
       el.hidden=!available.has(el.dataset.icon);el.setAttribute('aria-pressed',String(state.selectedIcons.includes(el.dataset.icon)));

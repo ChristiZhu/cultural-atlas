@@ -18,5 +18,5 @@ const { archivesByCity } = await import('../dist/scripts/archive-entries.js');
 assert.equal(archivesByCity.guangzhou['Guangcai Porcelain'],'porcelain','stable archive routing key');
 assert.equal(culturalIcons.find(x=>x.id==='har-gow').label,'Har Gow (Steamed Shrimp Dumplings)');
 assert.equal(culturalIcons.find(x=>x.id==='five-rams').label,'Five Rams Sculpture motif');
-assert.equal(culturalIcons.length,24,'complete Figma 07 icon collection');
-console.log('PASS: 29 matched map names, one explicitly unmatched subject, canonical library names, and unchanged archive key and 24 library glyphs.');
+assert.equal(culturalIcons.length,41,'complete icon collection');
+console.log('PASS: 29 matched map names, one explicitly unmatched subject, canonical library names, and unchanged archive key and 41 library glyphs.');

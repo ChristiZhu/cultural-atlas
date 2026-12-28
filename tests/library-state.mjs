@@ -2,9 +2,9 @@ import assert from 'node:assert/strict';
 import {culturalIcons,createLibraryState,MAX_SELECTED_ICONS} from '../dist/scripts/library-state.js?v=20260922-library-final';
 
 const state=createLibraryState();
-const counts={guangzhou:10,beijing:3,shanghai:5,taiyuan:2,dehong:4};
-assert.equal(state.getState().availableIcons.length,24);
-assert.equal(new Set(culturalIcons.map(icon=>icon.id)).size,24);
+const counts={guangzhou:12,beijing:6,shanghai:9,taiyuan:6,dehong:8};
+assert.equal(state.getState().availableIcons.length,41);
+assert.equal(new Set(culturalIcons.map(icon=>icon.id)).size,41);
 for(const [city,count] of Object.entries(counts)){
  state.setCity(city);
  let snapshot=state.getState();
@@ -26,7 +26,7 @@ for(const [city,count] of Object.entries(counts)){
 }
 state.setCity('shanxi');assert.equal(state.getState().selectedCity,'taiyuan');
 state.toggleIcon('youmian');state.setCity('all');
-assert.equal(state.getState().availableIcons.length,24);
+assert.equal(state.getState().availableIcons.length,41);
 assert.deepEqual(state.getState().selectedIcons,['youmian'],'ALL retains still-available icons');
 state.setCity('unknown');assert.equal(state.getState().selectedCity,'all');
 console.log('PASS: all five city collections, stable identities, synchronized city and ordered selection, selection cap, deselection and ALL.');

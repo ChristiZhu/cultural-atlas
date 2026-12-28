@@ -110,6 +110,8 @@ for file in json.loads((ROOT/'design-sources/localization/artwork.json').read_te
    dest=ROOT/'dist/locales/artwork-zh'/Path(file['file']).with_suffix('.json').name;dest.parent.mkdir(exist_ok=True)
    dest.write_text(json.dumps(entries,ensure_ascii=False,separators=(',',':')));manifest[file['file']]='artwork-zh/'+dest.name
   else:manifest[file['file']]=entries
+for face in sorted((ROOT/'dist/locales/artwork-zh').glob('*.json')):
+ manifest['assets/archive/'+face.stem+'.svg']='artwork-zh/'+face.name
 (ROOT/'dist/locales/artwork-zh.json').write_text(json.dumps(manifest,ensure_ascii=False,separators=(',',':')))
 out=ROOT/'work/localization';out.mkdir(exist_ok=True,parents=True);(out/'typography-audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2))
 print(f'{count} translated vector layers in {len(manifest)} files. English artwork unchanged.')

@@ -1,0 +1,127 @@
+{
+  "id": "guangzhou-jade",
+  "city": "guangzhou",
+  "item": "Guangning Jade Carving",
+  "category": "craft",
+  "element": "GZ-C-002",
+  "row": 15,
+  "name": [
+    "Guangzhou Jade Carving",
+    "广州玉雕"
+  ],
+  "palette": [
+    "#32675E",
+    "#B0C2A2",
+    "#933C35"
+  ],
+  "mode": [
+    "radial",
+    "radial",
+    "none"
+  ],
+  "patterns": [
+    "diamond",
+    "four-way",
+    "grid"
+  ],
+  "layout": 0,
+  "crop": [
+    0.6,
+    0.32,
+    0.5
+  ],
+  "short": [
+    "Guangzhou Jade",
+    "广州玉雕"
+  ],
+  "place": [
+    "Carving · Nanyue King Museum",
+    "广州玉雕 · 南越王博物院"
+  ],
+  "hook": [
+    "A dragon crosses the ring",
+    "游龙越过玉环"
+  ],
+  "caption": [
+    "Openwork pendant, Nanyue King Museum",
+    "南越王博物院藏透雕龙凤纹重环玉佩"
+  ],
+  "caption2": [
+    "A claw reaches through the divided field.",
+    "龙爪从两圈之间探出。"
+  ],
+  "story": [
+    "A dragon occupies the inner circle of this Han pendant. One claw reaches the outer ring. A phoenix rests on another. The carver uses the boundary twice, first to divide the figures, then to connect them.",
+    "汉代玉佩的内圈盘着一条游龙。龙的后爪探向外圈，凤鸟立在龙的前爪上。玉环先将两者分开，又让它们在同一处相接。"
+  ],
+  "context": [
+    "Guangzhou carvers also cut spheres within spheres. Each shell can turn on its own. The excavated pendant and a modern jade ball pose a related question. How much stone can disappear while the shape holds?",
+    "广州玉雕匠人也会琢制层层相套、能各自转动的玉球。出土的玉佩与近代玉球相隔久远，却有同一道难题。要留下多少玉料，形体才能成立？"
+  ],
+  "status": [
+    "Guangzhou jade carving is a national heritage craft. The pendant is an earlier local example of openwork.",
+    "广州玉雕列入国家级非遗名录。这里以本地出土的古玉对照透雕技法。"
+  ],
+  "study": [
+    "Carving with air",
+    "把空隙也刻出来"
+  ],
+  "material": [
+    "Pierced openings turn the background into part of the design. Look through the cloud scrolls at the edge. The thin joins have to carry the weight of the curls on either side.",
+    "透雕让背景也成为纹样。沿外圈的卷云纹看去，细小的连接处承托着两侧卷曲的玉片。"
+  ],
+  "observation": [
+    "The museum describes pale jade stained yellow-white in burial. A polished edge catches a thin line of light. Red cloth shows through the deep cuts.",
+    "馆藏说明记载玉色青白，受土沁后泛黄白。光沿磨亮的边缘游走，深处的孔洞透出红色衬底。"
+  ],
+  "extraction": [
+    "Trace the two rims from the front. Follow the sweep of the tail where it breaks the division. A pair of plain circles would lose that crossing.",
+    "正看两道环沿，追踪龙尾越界的弧线。只画两只圆环，恰好会丢掉这处交接。"
+  ],
+  "modules": [
+    "Outer ring / Inner coil / Bridge",
+    "外环 / 内旋 / 连桥"
+  ],
+  "colourNames": [
+    "Jade shade / Pale stone / Cloth",
+    "玉影 / 青白玉 / 衬布"
+  ],
+  "construction": [
+    "Hold one centre. Cut two crescent windows into the outer band. Turn the second through half a circle and curl the inner strip back towards the centre.",
+    "共用一个圆心，在外带挖出两弯月牙。第二弯转过半周，内带向圆心回卷。"
+  ],
+  "level": [
+    "High abstraction. Only the crossing and the turn of the two bodies remain.",
+    "高度抽象。只留下越过分界的连桥与双身回旋的走势。"
+  ],
+  "rhythm": [
+    "Offset alternate rows by half a disc. The little bridges point into the gaps of the next row.",
+    "隔行错开半个圆盘，让小桥朝向下一行的空隙。"
+  ],
+  "sources": [
+    [
+      "China ICH · Guangzhou jade",
+      "中国非遗网 · 广州玉雕",
+      "https://www.ihchina.cn/art/detail/id/14128.html"
+    ],
+    [
+      "Nanyue King Museum · Pendant",
+      "南越王博物院 · 重环玉佩",
+      "https://www.nywmuseum.org.cn/Collection/Details/?nid=48"
+    ]
+  ],
+  "photos": [
+    [
+      "Shujianyang",
+      "Shujianyang",
+      "Jade Openwork Disk with Dragon and Phoenix 2.jpg",
+      "https://commons.wikimedia.org/wiki/File:Jade_Openwork_Disk_with_Dragon_and_Phoenix_2.jpg",
+      "CC0",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  ],
+  "inset": [
+    "One tail, two rings",
+    "一尾跨两环"
+  ]
+}

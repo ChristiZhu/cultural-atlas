@@ -1,24 +1,30 @@
 # The Cultural Atlas
 
-Desktop implementation of the existing [Figma design](https://www.figma.com/design/UhEArSCz5IP1o8K4rDrRR5/?node-id=0-1).
+Bilingual website based on the original [Figma design](https://www.figma.com/design/UhEArSCz5IP1o8K4rDrRR5/?node-id=0-1).
+
+## Community Voices
+
+[Community Voices](https://christizhu.github.io/cultural-atlas/social-impact/) uses a [separate moderation service](server/perspectives/production/README.md) with its own database and media bucket. The existing [Community Patterns service](server/README.md) owns the public patterns. Only the contents of `dist/` are deployed to GitHub Pages.
 
 ## Run
 
 Serve `dist/` with any static HTTP server, e.g. `python3 -m http.server 4173 --directory dist`.
-No dependencies or build step are required.
+The static site needs no build step. It connects to the live gallery by default. For local publication tests with a private SQLite database, run `ATLAS_LOCAL_COMMUNITY=1 node server/index.mjs` on Node 24 and open [the Siu Mai book](http://127.0.0.1:4173/cultural-atlas/#map/guangzhou/siu-mai).
+
+The five maps cover 30 objects, 30 bilingual books and 41 motifs. The [map register and source ledger](design-sources/archives/field-books/README.md) identifies the 17 additions and their image credits. The [Cantonese Siu Mai source notes](design-sources/archives/siu-mai/README.md) document the photography, construction and build. See [Community Patterns](server/README.md) for hosting and translation.
 
 ## Screens and interactions
 
-- Homepage (`1:1358`): click the window to enter the city board (`1:3`). Reload starts here.
+- Homepage (`1:1358`): enter the world map through the window. Choose China to reach the city board (`1:3`). Refreshing a linked page restores that route.
 - Board: each original paired city card opens its own map (Guangzhou, Beijing, Shanghai, Dehong, or Taiyuan; the original board label remains Shanxi). The whole original vector group lifts 8 design pixels over 300 ms on hover and gently scales down on press, without a blue flash.
 - Guangzhou map: Frame 03 (`1:10306`) and Frame 04 (`1:10463`) share one SVG map, six markers, and independent panel/filter state. Collapse and expand the information panel with the edge control. Its original vector fill provides light pink hover/pressed feedback without extending outside its shape.
 - Food, Architecture, and Craft each show their two matching markers. Only one filter can be selected. Clicking it again restores all six markers. The selection persists through panel toggles and navigation. All three outlines use a consistent 1.5px non-scaling vector stroke with smooth joins. Selected buttons change only their background to `#84C9E1` and stroke to `#206EB8`; the extra expanded-panel status text is removed. The existing compact header reflects ALL, FOOD, ARCHITECTURE, or CRAFT directly from the live filter state. There is no second label.
-- Home returns to the board. Icon Library opens Frame 07 (`1:2238`), whose Home and Map links return to the board and map respectively. The library now filters the original nine Guangzhou icons by city and carries the filter and icon-selection state through the Figma flow.
+- Home returns to the board. Icon Library opens Frame 07 (`1:2238`), whose Home and Map links return to the board and map respectively. The library now filters the collection by city and carries the filter and icon-selection state through the Figma flow.
 - The main map and all six symbols share one zoom/pan transform. Wheel and trackpad zoom range from 65% to 400%; dragging pans. The original compact Guangzhou overview shows a live rectangle calculated from the inverse camera transform. The ocean keeps its #84C9E1 blue base with two irregular procedural SVG ripple fields moving slowly on the compositor. The SVG viewBox extends to the entire browser viewport; the old Figma frame clip is removed so panned artwork paints all the way to either edge.
 - All six cultural markers retain the original Frame 03 dimensions, relative proportions and geographic positions. Each icon lifts slightly on hover and shows the latest Frame 06 (`1:2104`) blue name card. The shared SVG text component centers yellow lettering with a dark outer stroke, measures longer names and wraps when necessary. Cards render at 80% of their former size, with a clear gap above the hovered icon that accounts for the icon’s lift and map zoom. They remain visible over the icon/card and fade after leaving. Their hit area excludes the transparent export margins so they cannot obstruct icon clicks. Escape or dragging closes the card; filtering out its item also closes it.
-- Clicking Canton Tower or Guangcai Porcelain opens its completed front cover (`1:9511` or `1:9587`) in a native modal dialog over the exact current map. Clicking the other four markers does nothing. The old Go to Front Cover button is removed; no placeholder cultural pages exist. Background navigation and all map interactions are inert while the dialog is open. Exit clears the marker label/selection and restores focus to the map region; only deliberate pointer movement can show a label again. The map is dimmed, its ocean animation paused, and its camera/filter/panel state retained. Click outside the book, press Escape or use browser Back to close it.
+- Every existing marker in Guangzhou, Beijing, Shanghai, Taiyuan and Dehong links to a book. The book opens over the current map, library or community post. Click outside the book, press Escape or use browser Back to leave. The map retains the category, panel and camera for each city, including after a refresh.
 - Frame 04's Specific Location overview and Filter Info are docked together at the lower-left viewport edge, independent of map pan/zoom. One original outlined Cultural Atlas logo is shared by the map and subsequent screens at the upper-left viewport edge; it is hidden on the window and city board.
-- Top-right navigation retains the original vector lettering at 75% of its former visible size, with at least 44px-high click targets.
+- The Board’s paper tab opens the world map. The map returns to the city board. The library returns to exploration, and Pattern Lab uses its original previous-step controls. Community posts have both Close and Back to Community Patterns.
 - Navigation provides underline hover/focus and pressed feedback. Buttons support keyboard activation. Browser history, focus management, and reduced-motion preferences are supported.
 
 
@@ -28,7 +34,7 @@ No dependencies or build step are required.
 - Click the front cover to open; right and left page hit areas turn forward/backward. The exact Figma `69:7`, `69:8`, and `69:54` interaction icons follow the pointer as Next, Previous and Exit. They do not receive pointer events. Click the back cover to flip back to the front without closing the dialog.
 - The transparent outer stage stays fixed. Figma source covers use a 645 × 825.05 paper silhouette; all four spreads use 1290 × 825.05 paper at the same top edge and a shared central spine. Each page retains its original kraft artwork; no extra board remains behind the closed book. Covers slide to the right page before a 650 ms opening turn. Final closing turns finish before the separate 360 ms slide to center; back-to-front flips take 700 ms. Ordinary turns animate only a fixed-size two-sided sheet. Animations run sequentially using transforms, with decoded artwork preloaded. Reduced-motion users get immediate state changes.
 - Original vector page exports retain outlined lettering and the photographs embedded in Figma. The archive frames’ own backdrop, map silhouette and navigation were removed so the live map remains behind the book. The Figma source paper geometry is normalized and re-exported as complete vector sheets, including each spread’s original colors and texture. The covers scale uniformly to the matching single-page dimensions. Only the page being turned moves; opening reveals the right page beneath the cover, and closing clears the spread before the centered-cover slide.
-- Porcelain currently has its original cover only. No unrelated interior pages or placeholder content have been added.
+- Portrait phones show one leaf at a time. The Board and open books share the language setting. The Siu Mai book and the 17 new editions include bilingual screen reader transcripts and linked credits.
 - Compact fixed +/− buttons share the existing map camera, 65–400% zoom limits and smooth zoom animation. The collapse/expand controls are vertically centered without changing their horizontal placement.
 
 ## Structure
@@ -38,7 +44,7 @@ No dependencies or build step are required.
 - `dist/styles/map.css`: map states, aligned hit areas, filter and navigation feedback.
 - `dist/scripts/scenes.js`: screen definitions, trusted vector loading and shared helpers.
 - `dist/scripts/app.js`: navigation, asset readiness, focus, history and reduced-motion handling.
-- `dist/scripts/guangzhou.js`: map category/panel/selection state, live overview projection, marker layers and the two allowed cover destinations.
+- `dist/scripts/city-map.js` handles city state, the overview, markers and archive links.
 - `dist/scripts/map-camera.js`: bounded zoom, pan gestures, keyboard navigation, reset animation and the shared world transform.
 - `dist/scripts/name-card.js`: shared outlined hover labels, text fitting, pointer retention and fade timing.
 - `dist/scripts/ocean.js`: procedural SVG ocean texture layers; CSS controls their slow motion.
@@ -64,16 +70,13 @@ Chrome desktop checks cover actual painted content near both viewport edges, 151
 The Icon Library navigation keeps its original button styling and size, with a 36-design-pixel horizontal gap. Refinement checks assert invariant transparent stage and spread hit-area bounds through all animation phases, opening/closing phase order, Figma cursor direction and placement, clean archive exit, deliberate rehover and reduced-motion behavior.
 
 
-## Icon library and Figma showcase flow
+## Icon Library and Pattern Lab
 
-- Frame 07 (`1:2238`) uses the current original vector tray, city tabs, text, nine Guangzhou icons and empty slots. ALL and Guangzhou share those nine icons. Beijing, Shanghai, Dehong and Shanxi have empty collections; no new cultural artwork is invented. The Figma label is Shanxi, so the site retains that spelling.
-- Only one city is active, using the original `#206EB8` fill and white lettering; inactive tabs retain `#A4D4E5` and black lettering. Collection changes use a short 320 ms slide/fade, cancel safely on fast clicks, and respect reduced motion.
-- Frame 08 (`1:2437`) carries the same available set into the original 92-unit card positions. The ninth source icon is carried from 07 into the corresponding ninth slot. Cards toggle independently: default pink and dark artwork, light-blue hover, exact blue/white selected treatment. No selection cap or generation requirement is imposed in this step. Blank Figma grid slots remain decoration, never selectable placeholders.
-- `library-state.js` owns `selectedCity` and `selectedIcons`, publishes snapshots, and validates icon membership. ALL/Guangzhou transitions retain selections; changing to an empty city removes unavailable selections. State persists through application navigation and browser Back/Forward, without duplicating screens for combinations of selected icons.
-- The existing navigation controller also connects 08 → 09 Creating → 10 Preview → 11 Save → 12 Saved. These later screens display the supplied Figma example; no pattern-generation algorithm runs. Redo replays the example, Back returns to selection, and Save downloads the checked-in Figma pattern SVG before showing confirmation. Confirmation Exit returns to Save; Home returns to the city board. Global Map/Home navigation remains shared with the existing site.
-- `icon-library.js` binds semantic HTML buttons to the tagged original Figma SVG layers. `library.css` changes only interaction states and respects the existing uniform desktop scaling. No duplicate routing system or external dependencies were added.
+The All tab holds 41 symbols in four rows. City tabs use the original three-row tray. Guangzhou has 12 motifs, Beijing 6, Shanghai 9, Dehong 8 and Taiyuan 6. The differences reflect the separate historical motifs for painted porcelain, Jinshan painting and Jingpo brocade.
 
-Library verification covers all cities, empty sets, rapid filter changes, exact active colors, hover vs selected states, toggling and multi-select, city/selection persistence through routes and history, Next/Back/Redo/Save and the actual example download, global navigation, wide desktop fit, reduced motion, and browser errors.
+Each symbol opens its source book. Next opens the selection view. Choose one to three icons, generate a design, change its colours, regenerate it or save a PNG. The city filter and valid selections persist through the workflow. The local preview can publish to a private SQLite gallery.
+
+Run `node tests/field-books.mjs` to compare the 30 map keys with the archive routes, artwork and submission schema. With Playwright and Chrome available, `node tests/field-books-browser.cjs` opens the 41 links, uses every additional edition in Pattern Lab and checks a local publication. The gallery for this test exists only in memory.
 
 ## Shared city maps
 

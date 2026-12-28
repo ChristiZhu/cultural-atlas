@@ -1,0 +1,116 @@
+#guangzhou[data-category=food] [data-perspectives]>g:not([data-kind=food]),
+#guangzhou[data-category=architecture] [data-perspectives]>g:not([data-kind=architecture]),
+#guangzhou[data-category=craft] [data-perspectives]>g:not([data-kind=craft]){display:none}
+#about .impact-invitation{display:inline-block;margin:18px 0 0;font-size:16px;text-decoration:underline;text-underline-offset:6px}
+#about .impact-invitation:hover{text-decoration-thickness:2px}
+#about .impact-invitation:focus-visible{outline:2px solid currentColor;outline-offset:7px}
+
+@media(max-width:700px){
+  .board-tab--voices{order:1}
+  #guangzhou nav.shared-navigation{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;gap:16px;scroll-padding-inline:8px}
+}
+
+.voice-pin{cursor:pointer;outline:none;-webkit-tap-highlight-color:transparent}
+.map-world .voice-pin{pointer-events:all}
+@media(pointer:coarse){
+  /* Keep a touch target around the small print without changing its visible proportions. */
+  .map-world .voice-pin .voice-hit{stroke:transparent;stroke-width:8px;vector-effect:non-scaling-stroke}
+}
+.voice-symbol{transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 1.5px 1.5px #18599233);transition:transform .24s ease,filter .24s ease}
+.voice-pin:is(:hover,:focus-visible,[aria-expanded=true]) .voice-symbol{transform:translateY(-4px) scale(1.06);filter:drop-shadow(0 4px 3px #18599255)}
+.voice-pin:is(:focus-visible,[aria-expanded=true]) .voice-symbol{filter:drop-shadow(0 3px 2.5px #18599288)}
+.voice-pin:is(:focus-visible,[aria-expanded=true]) .voice-seal{stroke-width:3}
+.voice-tip,.voice-popup{position:fixed;z-index:12;color:#234666;background:#fff9eb;overflow-wrap:anywhere;box-shadow:0 5px 16px #19365929,0 2px 3px #19365916}
+.voice-tip{pointer-events:none;padding:6px 14px;max-width:min(286px,calc(100vw - 24px));text-align:center;font:20px/1.32 'Ugly Dave','Atlas Hand SC',sans-serif;border-radius:2px;border-bottom:3px solid #f7cada}
+@font-face{font-family:'Voice Sans';src:url(../assets/fonts/dm-sans-latin.woff2) format('woff2');font-weight:100 1000;font-display:swap}
+.voice-popup{width:min(304px,calc(100vw - 24px));padding:18px 18px 12px;border-radius:3px;border-top:5px solid #f7cada;max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;font:15px/1.5 'Voice Sans','Atlas Sans SC',sans-serif}
+.voice-close{position:absolute;top:0;right:0;width:40px;height:40px;background:none;cursor:pointer;border:0;color:#185992;font:26px/1 'Voice Sans',sans-serif}
+.voice-close:hover{color:#973962}
+.voice-close:focus-visible{border-radius:50%;outline:none;box-shadow:inset 0 0 0 4px #fff9eb,inset 0 0 0 6px #d9719f}
+.voice-popup :focus-visible{outline:2px solid #206eb8;outline-offset:-3px;border-radius:3px}
+.voice-head{display:flex;align-items:center;gap:13px;margin-right:12px}
+.voice-head>div{min-width:0}
+.voice-head h2{margin:0 0 6px;color:#185992;font:400 20px/1.22 'Ugly Dave','Atlas Display SC',sans-serif}
+.voice-head img{object-fit:cover;background:#c8e5f9;flex:none;transform:rotate(-2deg)}
+.voice-head p,.voice-story small{font-size:13px;color:#44627a;margin:0}
+.voice-story{margin-top:14px}
+.voice-story p{margin:0 0 5px;text-wrap:pretty}
+.voice-story small{display:block}
+.voice-expand,.voice-more{display:block;width:fit-content;min-height:38px;margin:12px 0 0;background:#c8e5f9;text-decoration:none;padding:8px 14px;font-weight:650;color:#174975;font-size:14px}
+.voice-expand:hover,.voice-more:hover{text-decoration:underline;text-underline-offset:3px}
+@media(prefers-reduced-motion:reduce){
+  .voice-pin .voice-symbol{transition:none;transform:none!important}
+}
+
+/* Give the two long English labels two lines within the same row on phones. */
+@media(max-width:620px){
+  #guangzhou nav.shared-navigation{--nav-edge:8px;gap:clamp(4px,1.8vw,11px);padding-inline:2px;justify-content:safe center;width:calc(100% - 16px)}
+  #guangzhou nav.shared-navigation .nav-button::before{inset:0 -2px}
+  :lang(en) #guangzhou nav.shared-navigation{--nav-size:clamp(9.5px,3vw,14px);--nav-scale:calc(var(--nav-size) / 24)}
+  :lang(en) #guangzhou nav.shared-navigation :is(.nav-voices,.nav-community){white-space:normal;width:7.05em;line-height:1.25}
+  :lang(zh) #guangzhou nav.shared-navigation{--nav-size:clamp(15px,4.6vw,16px)}
+}
+
+.voice-actions,.voice-strip,.voice-reader .story-head{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.voice-expand,.voice-next,.voice-reader button{border:0;cursor:pointer;font-family:inherit}
+.voice-expand,.voice-more{line-height:1.5;border-radius:2px}
+.voice-next{background:none;padding:8px 0;margin:12px 0 0 auto;font-size:13px;color:#185992}
+.voice-next:hover,.voice-reader .link:hover{text-decoration:underline}
+.voice-reader{padding:0;border:0;border-radius:3px;background:#fff9eb;color:#234666;width:min(890px,86vw);max-width:none;max-height:82dvh;inset:0;margin:auto;overflow:auto;overscroll-behavior:contain;box-shadow:0 12px 36px #19365936,0 3px 6px #1936591a;font:16px/1.65 'Voice Sans','Atlas Sans SC',sans-serif}
+.voice-reader::backdrop{background:rgb(28 51 75/.25)}
+.voice-reader article{display:grid;grid-template-columns:1fr 1.1fr;align-items:start;column-gap:clamp(24px,2.4vw,40px);padding:clamp(34px,3vw,46px);border-top:7px solid #f7cada}
+.voice-reader :focus-visible{outline:2px solid #206eb8;outline-offset:2px}
+.voice-reader .voice-close{position:sticky;grid-area:1/1/4/-1;align-self:start;justify-self:end;top:8px;margin:-35px -32px 0 0;border-radius:50%;background:#fff9eb;z-index:1}
+.voice-reader figure{margin:0;grid-area:1/1/4/2;min-width:0;position:sticky;top:30px}
+.voice-reader .voice-photo{display:block;width:100%;aspect-ratio:1;max-height:54dvh;object-fit:contain;background:#f5eddb;box-shadow:0 5px 10px #66472221;transform:rotate(-1.2deg)}
+.voice-strip{padding-top:18px}
+.voice-strip button{padding:0;background:none}
+.voice-strip img{display:block;width:56px;height:48px;object-fit:cover}
+.voice-strip [aria-pressed=true]{outline:2px solid #206eb8;outline-offset:3px}
+.voice-body{grid-area:1/2/2/3;min-width:0;overflow-wrap:anywhere}
+.voice-copy{grid-area:2/2/3/3;min-width:0;overflow-wrap:anywhere}
+.voice-reader footer{grid-area:3/2/4/3;background:#fff9eb}
+.voice-reader h2{font:400 clamp(28px,3vw,42px)/1.2 'Ugly Dave','Atlas Display SC',sans-serif;color:#185992;text-wrap:balance;margin:8px 0}
+.voice-reader p{margin:0}
+.voice-place,.voice-credit,.voice-reader .story-head{font-size:14px;color:#44627a}
+.voice-reader .story-head{border-top:1px solid #c8d3d7;margin-top:20px;padding:14px 0 10px;justify-content:space-between}
+.voice-reader .link{background:none;padding:6px 0;color:#185992;font-size:14px;font-weight:650}
+.voice-reader .story-text{white-space:pre-line;text-wrap:pretty}
+.voice-reader .voice-more{margin-top:24px;min-height:42px;padding:11px 18px;font-size:15px}
+@media(min-width:1100px){
+ .voice-reader{font-size:16px}
+ .voice-reader article{grid-template-columns:.9fr 1.15fr;padding:clamp(32px,2.65vw,44px)}
+ .voice-reader h2{font-size:clamp(28px,2.25vw,37px)}
+ .voice-reader .story-head{margin-top:14px;padding-block:10px}
+ .voice-reader .voice-close{margin:-29px -29px 0 0}
+ .voice-reader figure{top:40px}
+}
+@media(max-width:700px), (orientation:portrait) and (max-width:1099px){
+ .voice-reader{width:min(90vw,590px);max-height:78dvh;font-size:15px}
+ .voice-reader article{grid-template-columns:42% 1fr;gap:0 16px;padding:22px 19px 0}
+ .voice-reader .voice-close{margin:-16px -15px 0 0;top:4px}
+ .voice-reader figure{position:static;grid-area:1/1/2/2}
+ .voice-reader .voice-body{align-self:center;padding:14px 0 6px}
+ .voice-reader .voice-place{font-size:12px;padding-right:15px}
+ .voice-reader h2{font-size:clamp(20px,5.4vw,30px);margin:6px 0}
+ .voice-reader .voice-credit{font-size:13px;line-height:1.45}
+ .voice-reader .voice-copy,.voice-reader footer{grid-column:1/-1}
+ .voice-reader .story-head{margin-top:12px;padding:7px 0}
+ .voice-strip{gap:8px;padding-top:13px}
+ .voice-strip img{width:32px;height:30px}
+ .voice-reader footer{position:sticky;bottom:0;padding:10px 0 14px;box-shadow:0 -8px 9px #fff9eb}
+ .voice-reader .voice-more{margin-top:0;font-size:14px}
+}
+@media(max-height:540px){
+ .voice-reader{max-height:84dvh}
+}
+
+/* The creative scenes and the pattern gallery reuse the city navigation's type. */
+@media(max-width:700px){
+  .scene.pattern-scene:not(#about):not(#community):not(#guangzhou) nav.shared-navigation,
+  #community nav.shared-navigation{--nav-edge:10px;right:10px;flex-wrap:nowrap;justify-content:safe center;max-width:calc(100% - 20px);width:calc(100% - 20px);padding-inline:2px;gap:clamp(4px,1.8vw,11px)}
+  .scene:is(.pattern-scene,#community) nav.shared-navigation .nav-button::before{inset:0 -2px}
+  :lang(en) .scene:is(.pattern-scene,#community) nav.shared-navigation{--nav-size:clamp(10px,3.05vw,14px);--nav-scale:calc(var(--nav-size) / 24)}
+  :lang(en) .scene:is(.pattern-scene,#community) nav.shared-navigation :is(.nav-voices,.nav-community){white-space:normal;width:7.05em;line-height:1.25}
+  :lang(zh) .scene:is(.pattern-scene,#community) nav.shared-navigation{--nav-size:clamp(14px,4.4vw,16px)}
+}

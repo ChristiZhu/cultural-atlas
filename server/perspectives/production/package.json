@@ -1,0 +1,16 @@
+{
+  "name": "cultural-atlas-voices",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "validate": "node scripts/validate-artifact.mjs"
+  },
+  "dependencies": {
+    "@noble/hashes": "2.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.0"
+  },
+  "packageManager": "pnpm@11.25.0"
+}

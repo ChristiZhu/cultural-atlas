@@ -1,7 +1,9 @@
 import {communityRequest,previewURL} from './api.js';
 import {getLanguage} from '../i18n.js';
 import {cities,cityLabel,element,action,image,credit,sources,bindDialog} from './content.js';
-export function createGallery({navigate}){
+import {machineTranslate,reflectionLanguage,needsTranslation} from './translation.js';
+
+export function createGallery({navigate,openDetail,closeDetail}){
   const scene=document.querySelector('#community'),grid=scene.querySelector('.community-grid'),filters=scene.querySelector('.community-filters');
   const status=scene.querySelector('.community-status'),empty=scene.querySelector('.community-empty'),retry=scene.querySelector('[data-community-retry]'),more=scene.querySelector('[data-community-more]');
   const dialog=document.querySelector('#community-detail'),content=dialog.querySelector('.community-detail-content'),openDialog=bindDialog(dialog);
@@ -10,7 +12,7 @@ export function createGallery({navigate}){
   function selection(){for(const button of filters.children)button.setAttribute('aria-pressed',String(button.dataset.communityCity===filter));}
   for(const city of choices){const button=action(city.label,()=>{filter=city.id;selection();void load();});button.dataset.communityCity=city.id;filters.append(button);}selection();
   function card(entry){
-    const button=action('',()=>void showDetail(entry.id),'community-card');button.dataset.entry=entry.id;
+    const button=action('',()=>openDetail(entry.id),'community-card');button.dataset.entry=entry.id;
     const preview=image(previewURL(entry.id));preview.loading='lazy';preview.addEventListener('error',()=>{preview.hidden=true;button.prepend(element('p','','Preview unavailable'));},{once:true});
     button.append(preview,credit(entry.creatorName),element('span','community-city',cityLabel(entry.citySelection)));return button;
   }
@@ -25,33 +27,104 @@ export function createGallery({navigate}){
     }catch{if(ticket===revision){status.textContent='The community could not be reached. Please try again.';retry.hidden=false;}}
     finally{if(ticket===revision){busy=false;more.disabled=false;grid.setAttribute('aria-busy','false');}}
   }
+  // Keep a successful display translation for this tab. Reopening a post still
+  // checks its visibility with the API before painting anything from memory.
+  const translations=new Map();
+  const pending=new Map();
+  let activeEntry,languageRevision=0;
+  async function translated(entry,target){
+    const original=entry.reflection,key=JSON.stringify([entry.id,target,original]);
+    if(translations.has(key))return translations.get(key);
+    if(!pending.has(key))pending.set(key,(async()=>{
+      let text;
+      try{
+        const localized=await communityRequest('patterns/'+encodeURIComponent(entry.id)+'?lang='+target);
+        if(localized.translationStatus==='translated'&&localized.reflectionLanguage===target&&localized.reflectionOriginal===original)
+          text=localized.reflection;
+      }catch(error){if([404,410].includes(error.status))throw error;}
+      // The worker can exhaust its shared IP quota. Use the same keyless
+      // service from the reader's browser for this public message only.
+      if(!text||text===original)text=await machineTranslate(original,reflectionLanguage(original),target);
+      if(text&&text!==original){
+        if(translations.size>=100)translations.delete(translations.keys().next().value);
+        translations.set(key,text);
+      }
+      return text;
+    })().finally(()=>pending.delete(key)));
+    return pending.get(key);
+  }
+  async function paintThoughts(entry){
+    const ticket=++languageRevision,target=getLanguage();
+    const reflection=content.querySelector('.community-reflection');
+    if(!reflection)return;
+    const original=entry.reflection,source=reflectionLanguage(original);
+    function display(text,lang){
+      reflection.textContent=text;reflection.lang=lang==='zh'?'zh-CN':'en';
+    }
+    content.querySelector('.community-translation-note')?.remove();
+    display(original,source);
+    if(!needsTranslation(original,target))return;
+    try{
+      const text=await translated(entry,target);
+      if(ticket!==languageRevision||!dialog.open||target!==getLanguage()||activeEntry!==entry||!text||text===original)return;
+      display(text,target);
+      let showOriginal=false;
+      const status=element('span','','Translated'),note=element('div','community-translation-note');
+      const toggle=action('Show Original',()=>{
+        showOriginal=!showOriginal;
+        display(showOriginal?original:text,showOriginal?source:target);
+        toggle.textContent=showOriginal?'Show Translation':'Show Original';
+        status.textContent=showOriginal?'Original':'Translated';
+      },'community-translation-toggle');
+      note.append(status,toggle);reflection.after(note);
+    }catch(error){
+      if(ticket===languageRevision&&[404,410].includes(error.status))content.replaceChildren(element('p','',error.message));
+      // A timeout or a provider failure leaves the original readable.
+    }
+  }
   async function showDetail(id){
-    detailId=id;
+    if(dialog.open&&detailId===id)return;
+    detailId=id;activeEntry=null;languageRevision++;
     detailRequest?.abort();const controller=new AbortController();detailRequest=controller;
     content.replaceChildren(element('p','','Loading patterns…'));if(!dialog.open)openDialog();
     try{
-      const entry=await communityRequest(`patterns/${encodeURIComponent(id)}?lang=${getLanguage()}`,{signal:controller.signal});
+      const entry=await communityRequest('patterns/'+encodeURIComponent(id),{signal:controller.signal});
       if(controller.signal.aborted||!dialog.open)return;
+      activeEntry=entry;
       const layout=element('div','community-detail-layout'),description=element('div');
-      description.append(credit(entry.creatorName),sources(entry.citySelection,entry.iconsUsed,async(city,archive)=>{dialog.close();await navigate('map',{cityId:city});await navigate(archive);}));
+      description.append(credit(entry.creatorName),sources(entry.citySelection,entry.iconsUsed,
+        (city,archive)=>navigate(archive,{cityId:city})));
       if(entry.reflection){
-        const reflection=element('p','community-reflection',entry.reflection);reflection.dataset.userContent='';reflection.lang=entry.reflectionLanguage==='zh'?'zh-CN':'en';
+        const reflection=element('p','community-reflection',entry.reflection);
+        reflection.dataset.userContent='';reflection.setAttribute('aria-live','polite');
         description.append(element('h3','','Thoughts Behind Your Pattern'),reflection);
-        if(entry.translationStatus==='translated'){
-          let original=false;const noteStatus=element('span','','Translated');const toggle=action('Show Original',()=>{
-            original=!original;reflection.textContent=original?entry.reflectionOriginal:entry.reflection;
-            reflection.lang=(original?entry.sourceLanguage:entry.reflectionLanguage)==='zh'?'zh-CN':'en';
-            toggle.textContent=original?'Show Translation':'Show Original';
-            noteStatus.textContent=original?'Original':'Translated';
-          },'community-translation-toggle');
-          const note=element('div','community-translation-note');note.append(noteStatus,toggle);description.append(note);
-        }else if(entry.translationStatus==='unavailable')description.append(element('p','community-translation-note','Translation is temporarily unavailable. Showing the original.'));
       }
       layout.append(image(previewURL(entry.id)),description);content.replaceChildren(layout);
-    }catch(error){if(!controller.signal.aborted)content.replaceChildren(element('p','',error.message==='This pattern is no longer available.'?error.message:'The community could not be reached. Please try again.'),action('Try Again',()=>void showDetail(id)));}
+      void paintThoughts(entry);
+    }catch(error){
+      if(!controller.signal.aborted)content.replaceChildren(element('p','',error.message==='This pattern is no longer available.'?error.message:'The community could not be reached. Please try again.'),action('Try Again',()=>{detailId=null;void showDetail(id);}));
+    }
   }
-  dialog.addEventListener('close',()=>{if(!dialog.open){detailRequest?.abort();detailId=null;}});
-  window.addEventListener('atlas:language',()=>{if(dialog.open&&detailId)void showDetail(detailId);});
+  dialog.addEventListener('close',()=>{
+    if(dialog.open)return;
+    detailRequest?.abort();languageRevision++;activeEntry=null;
+    const id=detailId;detailId=null;closeDetail(id);
+  });
+  window.addEventListener('atlas:language',()=>{if(dialog.open&&activeEntry)void paintThoughts(activeEntry);});
   more.addEventListener('click',()=>void load({append:true}));retry.addEventListener('click',()=>void load());scene.querySelector('[data-community-refresh]').addEventListener('click',()=>void load());
-  return {enter:()=>{if(!loaded)void load();},showDetail,reset:()=>{filter='*';selection();loaded=false;},close:()=>dialog.close()};
+  async function enter(context){
+    if(loaded)return;
+    if(context&&choices.some(city=>city.id===context.filter)){
+      filter=context.filter;selection();
+    }
+    await load();
+    if(!context)return;
+    while(cursor&&loaded&&!busy&&grid.children.length<context.count){
+      const previous=cursor;
+      await load({append:true});
+      if(cursor===previous)break;
+    }
+    if(scene.classList.contains('scene--active'))scene.scrollTop=context.y;
+  }
+  return {enter,showDetail,reset:()=>{filter='*';selection();loaded=false;},close:()=>dialog.close()};
 }

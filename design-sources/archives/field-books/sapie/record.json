@@ -1,0 +1,140 @@
+{
+  "id": "sapie",
+  "city": "dehong",
+  "item": "Sapie",
+  "category": "food",
+  "element": "DH-F-001",
+  "row": 8,
+  "name": [
+    "Sapia / Bitter Herbal Dipping Sauce",
+    "撒撇"
+  ],
+  "palette": [
+    "#425F3A",
+    "#9FBA6A",
+    "#B54329"
+  ],
+  "mode": [
+    "radial",
+    "asymmetric",
+    "weak"
+  ],
+  "patterns": [
+    "diamond",
+    "half-drop",
+    "four-way"
+  ],
+  "layout": 1,
+  "crop": [
+    0.23,
+    0.68,
+    0.45
+  ],
+  "short": [
+    "Sapie",
+    "撒撇"
+  ],
+  "place": [
+    "Dehong · Dai rice noodles and dip",
+    "德宏 · 傣味细米线与蘸汁"
+  ],
+  "hook": [
+    "A meal around a dip",
+    "围着蘸水吃一餐"
+  ],
+  "caption": [
+    "Dip, greens and rice noodles served separately",
+    "分开盛放的蘸水、鲜蔬与米线"
+  ],
+  "caption2": [
+    "A garnish of chilli sits on the dark sauce.",
+    "深色蘸水上浮着一撮红辣椒。"
+  ],
+  "story": [
+    "Dai hosts in Dehong serve fine rice noodles, accompaniments and a bowl of sauce. Dip a small bundle, then take a leaf or a slice from the side plate. Each mouthful brings the three parts together.",
+    "德宏傣家待客常把细米线、配菜和一碗蘸水分别摆开。夹起一小束米线蘸一下，再添一片菜叶或肉片。三样东西到入口时才聚在一起。"
+  ],
+  "context": [
+    "In bitter sa, a cooked bitter liquid from the bovine intestine gives the dipping bowl its distinctive taste. Lemon sa takes a different route, with a sharp, fresh acidity.",
+    "苦撒的特别滋味来自牛苦肠汁熬出的苦水。柠檬撒走的是另一条路，入口清新，酸味鲜明。"
+  ],
+  "status": [
+    "Yunnan’s cultural reporting documents changing local versions, including fruit dips. The map’s English label describes the bitter variety.",
+    "云南地方报道记录了水果撒等不断变化的吃法。地图的英文说明侧重其中的苦撒。"
+  ],
+  "study": [
+    "The sauce stays apart",
+    "蘸水自成一碗"
+  ],
+  "material": [
+    "The small bowl changes how a plate is arranged. Rice strands can be gathered into loose coils. Fresh herbs remain whole at the edge, while finely cut greens disperse through the sauce.",
+    "小碗改变了整盘食物的布局。米线可以松松地盘成束，新鲜香草整叶放在边上，切细的青绿碎末却散在蘸水里。"
+  ],
+  "observation": [
+    "Look down into the bowl. The rim makes a precise circle. Chilli and chopped herbs break its dark surface into points. Beside it, the white noodles draw much longer curves.",
+    "俯看小碗，碗沿画出完整的圆。辣椒和香草碎将深色水面分成许多小点。一旁的白米线却拖出更长的弧线。"
+  ],
+  "extraction": [
+    "Keep the rim and the bundle that approaches it. Include the empty interval between the two so the action of dipping can still be imagined.",
+    "取碗口和伸向它的一束米线。保留两者之间的间隔，让人仍能想象蘸取的动作。"
+  ],
+  "modules": [
+    "Dip / Rice strands / Herbs",
+    "蘸水 / 米线 / 香草"
+  ],
+  "colourNames": [
+    "Herb / Leaf / Chilli",
+    "香草 / 叶绿 / 辣椒"
+  ],
+  "construction": [
+    "Move a circle off centre. Sweep three parallel arcs round its upper side, then taper two leaf shapes into the open corner. The dots sit inside the bowl.",
+    "圆碗略偏离中心。三条平行弧线绕过上方，在空角里收出两枚叶形。小圆点落在碗内。"
+  ],
+  "level": [
+    "Medium abstraction. A circle, a bundle and two leaves carry the three parts of the meal. The plate itself disappears.",
+    "中度抽象。圆碗、线束和两片叶子保留一餐的三部分，省去外盘。"
+  ],
+  "rhythm": [
+    "Place smaller bundles in the spaces between full-sized bowls. Their curved strands draw a second path through the print.",
+    "在原大碗口的间隙放入缩小的一组。弯曲的米线又在纹样中穿出第二条路径。"
+  ],
+  "sources": [
+    [
+      "Yunnan Cuisine Association",
+      "云南省烹饪协会 · 德宏撒撇",
+      "https://www.yncook.com/sys-nd/96.html"
+    ],
+    [
+      "Yunnan Daily Group · Dehong",
+      "云南网 · 德宏风味",
+      "https://minzu.yunnan.cn/system/2024/09/13/033227850.shtml"
+    ],
+    [
+      "The Paper · Dai cooking",
+      "澎湃政务 · 傣族饮食",
+      "https://www.thepaper.cn/newsDetail_forward_1869170"
+    ]
+  ],
+  "photos": [
+    [
+      "Dehong Culture and Tourism Bureau",
+      "德宏州文化和旅游局",
+      "乐享云南 · 德宏撒撇",
+      "https://m.thepaper.cn/baijiahao_22764400",
+      "Study copy",
+      ""
+    ],
+    [
+      "Dehong Culture and Tourism Bureau",
+      "德宏州文化和旅游局",
+      "乐享云南 · 德宏撒撇",
+      "https://m.thepaper.cn/baijiahao_22764400",
+      "Study copy",
+      ""
+    ]
+  ],
+  "inset": [
+    "Three parts of a meal",
+    "一餐的三个部分"
+  ]
+}
