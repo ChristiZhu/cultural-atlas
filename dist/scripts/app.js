@@ -19,8 +19,13 @@ atlas.dataset.screen=initialScene;
 document.body.style.backgroundColor=scenes[initialScene].background;
 if(initialScene==='home')showScene(document.querySelector('#home'),true);
 initNavigation();
-await initLocalization();
 const trigger = document.querySelector('#enter-window');
+// The window is already visible while the locale artwork is downloading.
+let entryRequested = false;
+const rememberEntry = () => { entryRequested = true; };
+trigger.addEventListener('click', rememberEntry, {once:true});
+await initLocalization();
+trigger.removeEventListener('click', rememberEntry);
 const status = document.querySelector('#status');
 const successLayer = document.querySelector('#save-success-layer');
 const map = createCityMap(document.querySelector('#guangzhou'), { navigate });
@@ -187,3 +192,4 @@ board.addEventListener('keydown', openBoardCity);
 
 // Keep direct links in the existing scene lifecycle, including asset preparation.
 if(initialScene!=='home')void restoreRoute();
+else if(entryRequested)void navigate('world');
